@@ -50,23 +50,6 @@ def save(fig, name: str) -> None:
     print("wrote", name)
 
 
-def fig_capital_test() -> None:
-    trials = RESULTS["feasibility"]["scarcity_trials"]["trials"]
-    labels = [f"{int(t['ha'])} ha" for t in trials]
-    need = [t["need"] / 1_000_000 for t in trials]
-    colors = [G0 if t["fits"] else RD for t in trials]
-    fig, ax = plt.subplots(figsize=(8.2, 3.8))
-    bars = ax.bar(labels, need, color=colors, width=0.62)
-    ax.axhline(20, color=OR, ls="--", lw=1.4, label="Opening capital ₦20 million")
-    for b, v in zip(bars, need):
-        ax.text(b.get_x() + b.get_width() / 2, v + 0.6, f"₦{v:.1f}m", ha="center", fontsize=8, color=G0)
-    ax.set_ylabel("Cycle 1 scarcity cash need (₦ million)")
-    ax.set_title("Cycle 1 Scarcity Cash Need by Hectare — Start at 2 ha")
-    ax.set_ylim(0, max(need) * 1.18)
-    ax.legend(frameon=False, fontsize=8)
-    save(fig, "fig_capital_test.png")
-
-
 def fig_land() -> None:
     cs = PLAN["cycles"]
     labels = [c["id"] for c in cs]
@@ -171,7 +154,6 @@ def fig_npv() -> None:
 
 
 def main() -> None:
-    fig_capital_test()
     fig_cycle1_uses()
     fig_land()
     fig_cycle_pnl()

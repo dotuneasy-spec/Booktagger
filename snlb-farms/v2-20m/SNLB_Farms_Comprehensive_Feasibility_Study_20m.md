@@ -31,20 +31,6 @@ The crop is hybrid tomato on drip. Planning prices are ₦145,000 a basket in sc
 
 Cycle 1 plants 2 hectares on the 2027 scarcity season. That opening pack costs **₦18.25 million**. The ₦20 million cheque leaves **₦1.75 million** unspent as headroom above the cash trough. After Cycle 1, planted area rises on every cycle the reinvestment half can fund, and the road ends at 100 hectares.
 
-On the study’s own scarcity cost, a 2-hectare start is the whole-hectare stand this cheque funds with the kit, the lease and the cash trough in place. A 5-hectare scarcity stand needs **₦19.0 million** of production cash and another **₦3.0 million** for the lease, **₦22.0 million** before drip, borehole, crates, logistics, insurance or labour management. The full 5-hectare scarcity cash need is **₦40.5 million**.
-
-| Area | Cycle 1 scarcity cash need | Role in this plan |
-| --- | ---: | --- |
-| 1 ha | ₦11.80 million | Below the starting point |
-| **2 ha** | **₦18.25 million** | **Starting point** |
-| 3 ha | ₦25.12 million | Above the ₦20 million cheque |
-| 4 ha | ₦31.71 million | Above the ₦20 million cheque |
-| 5 ha | ₦40.51 million | Above the ₦20 million cheque |
-
-![Cycle 1 cash need by hectare](charts/fig_capital_test.png)
-
-*Figure: Scarcity Cycle 1 cash need by cultivated area. The starting point is 2 hectares. Source: December 2026 model.*
-
 **When to start cultivation in 2027.** Today is 24 December 2026. The scarcity window is a July–November Mile 12 sale. Working backward from a mid-July first pick:
 
 - Order hybrid seed by **15 January 2027** (8–12 week lead).
@@ -67,7 +53,7 @@ The block is full in **Cycle 7**, the scarcity cycle of Year 4. The 45 ha-per-cy
 
 **Planning-case result.** Year 1 net profit **₦95.1 million**. Year 5 net profit **₦3.24 billion** on 100 hectares. Five-year NPV at 18%, no terminal value, **₦3.79 billion**. Cycle 1 scarcity break-even is **₦17,786 per basket** against the ₦145,000 planning price.
 
-**Stress.** If scarcity prints ₦55,000, ordinary prints the January glut floor, yields fall 25% and costs inflate at 17%, the farm stays near 2–5 hectares and the five-year NPV at 18% is **about −₦19 million**. The plan is feasible on the planning prices. It is not feasible on that stacked stress.
+**Stress.** If scarcity prints ₦55,000, ordinary prints the January glut floor, yields fall 25% and costs inflate at 17%, the farm does not build the road to 100 hectares and the five-year NPV at 18% is **about −₦19 million**. The plan is feasible on the planning prices. It is not feasible on that stacked stress.
 
 ### Verdict
 
@@ -95,23 +81,9 @@ Cycle 1 is the scarcity season. That is agronomically possible in 2027. Cycle 1 
 
 ## 3. Opening capital and the 2-hectare start
 
-### 3.1 Why Cycle 1 starts on 2 hectares
+### 3.1 The 2-hectare opening pack
 
-Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost is ₦3.4 million per hectare. The starting point is 2 hectares because that is the whole-hectare scarcity stand the ₦20 million funds once the lease, the kit and the cash trough are paid.
-
-A 5-hectare stand is outside this opening cheque:
-
-| Line | 5 ha scarcity | 5 ha ordinary |
-| --- | ---: | ---: |
-| Production | ₦19,000,000 | ₦17,000,000 |
-| Lease of 100 acres | ₦3,000,000 | ₦3,000,000 |
-| **Subtotal** | **₦22,000,000** | **₦20,000,000** |
-| Opening capital | ₦20,000,000 | ₦20,000,000 |
-| Left for drip, water, crates, haul, insurance, manager | **−₦2,000,000** | **₦0** |
-
-A 5-hectare intensive drip stand also needs a kit. Cycle 1 CapEx on 5 hectares is about ₦10.5 million, and scarcity working capital including logistics, insurance, contingency, manager and a cash trough is about ₦24.8 million. Full cash need: **₦40.5 million**.
-
-Opening 5 hectares on the scarcity season would need a cheque of about **₦41 million**. This study starts the farm on 2 hectares.
+Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost is ₦3.4 million per hectare. Cycle 1 plants 2 hectares. The opening pack is **₦18.25 million**, and **₦1.75 million** remains as headroom above the cash trough.
 
 ### 3.2 Cycle 1 — where the ₦20 million goes
 
@@ -188,7 +160,7 @@ Scarcity production cost is ₦3.8 million per hectare. On 2 hectares that is �
 | Unallocated headroom | 1,753,000 |
 | **Held in the company account** | **2,603,000** |
 
-The ₦1.75 million headroom stays with the 2-hectare start. A third hectare lifts the scarcity cash need to ₦25.12 million.
+The ₦1.75 million headroom stays with the 2-hectare start.
 
 #### One-page Cycle 1 uses
 
@@ -420,7 +392,7 @@ The high Cycle 1 margin is the scarcity price. The starting point remains 2 hect
 | Scarcity / ordinary price | ₦55,000 / ₦15,000 | ₦145,000 / ₦33,000 | ₦145,000 / ₦33,000 |
 | Yield | 13.5 / 15.0 t/ha | 18 / 20 t/ha | 18 / 20 t/ha |
 | Tax | Full | Full | Holiday |
-| Path | Stays at 2–5 ha | Reaches 100 ha in Cycle 7 | Reaches 100 ha in Cycle 6 |
+| Path | Does not reach 100 ha | Reaches 100 ha in Cycle 7 | Reaches 100 ha in Cycle 6 |
 | 5-year NPV @ 18%, no TV | **−₦19.3 million** | **₦3.79 billion** | **₦7.38 billion** |
 
 ![Scenario NPV](charts/fig_three_case_npv.png)
