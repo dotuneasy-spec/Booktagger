@@ -10,7 +10,7 @@
 | [model/generate_charts.py](./model/generate_charts.py) | Figures |
 | [model/build_pdf.py](./model/build_pdf.py) | PDF |
 
-**Verdict:** a 5-hectare start is not possible on ₦20 million. Planning start is 2 hectares. Nursery 1–7 April 2027; transplant 1–7 May 2027; scarcity harvest July–September 2027.
+**Verdict:** a 5-hectare start is not possible on ₦20 million. Planning start is 2 hectares. Nursery 1–7 April 2027; transplant 1–7 May 2027; scarcity harvest July–September 2027. After Cycle 1, planted area rises every cycle the reinvestment half can fund. Planning path: 2 → 6 → 9 → 29 → 40 → 85 → 100 ha.
 
 The August 2026 study in the parent folder is unchanged.
 

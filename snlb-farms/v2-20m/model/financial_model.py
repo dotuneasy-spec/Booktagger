@@ -13,6 +13,8 @@ Allocation at every cycle close, after tax:
   15% of NPAT to the farm management company
   of the remaining 85%: 50% reinvested, 50% held as buffer
   (42.5% / 42.5% of NPAT).
+Cultivated area may rise on every cycle, scarcity or ordinary,
+funded only from the reinvestment pool.
 
 Run: python3 financial_model.py
 """
@@ -312,29 +314,58 @@ def next_cycle_cash_cost(
     }
 
 
+def incremental_lease_for_cycle(
+    ha: float,
+    season: str,
+    year: int,
+    acres_already_paid: float,
+    cost_inflation: float,
+) -> float:
+    """Annual lease is paid on the scarcity open. An ordinary expansion past
+    the acres already paid that year pays only the extra acres."""
+    infl = (1 + cost_inflation) ** (year - 1)
+    need = lease_acres_needed(ha)
+    if season == "Scarcity":
+        return need * LEASE_PER_ACRE * infl
+    extra_acres = max(0.0, need - acres_already_paid)
+    return extra_acres * LEASE_PER_ACRE * infl
+
+
 def choose_next_ha(
     p: CaseParams,
     current_ha: float,
     season: str,
     year: int,
     reinvest_pool: float,
-    charge_annual_lease: bool,
+    cash_on_hand: float,
+    acres_already_paid: float,
 ) -> float:
-    """Add hectares ahead of scarcity only, and only from the reinvestment pool.
+    """Add hectares on every cycle, from the reinvestment pool only.
 
-    Ordinary cycles hold the footprint. The buffer is not used for expansion.
+    The buffer is not used for expansion. Area rises by whole hectares, and
+    never by more than 45 hectares in one cycle.
     """
-    if season != "Scarcity":
+    if current_ha >= MASTER_HA - 1e-9:
         return current_ha
     max_ha = min(MASTER_HA, current_ha + HA_CAP_ADD)
     best = current_ha
-    base = next_cycle_cash_cost(p, current_ha, current_ha, season, year, charge_annual_lease)
+    charge_annual = season == "Scarcity"
+    base = next_cycle_cash_cost(p, current_ha, current_ha, season, year, charge_annual)
+    base_lease = incremental_lease_for_cycle(
+        current_ha, season, year, acres_already_paid, p.cost_inflation
+    )
+    if not charge_annual:
+        base["cash_cost"] += base_lease
     ha = current_ha
     while ha + 1 <= max_ha + 1e-9:
         trial_ha = ha + 1.0
-        trial = next_cycle_cash_cost(p, trial_ha, current_ha, season, year, charge_annual_lease)
-        extra = trial["cash_cost"] - base["cash_cost"]
-        if extra <= reinvest_pool + 1e-6:
+        trial = next_cycle_cash_cost(p, trial_ha, current_ha, season, year, charge_annual)
+        trial_lease = incremental_lease_for_cycle(
+            trial_ha, season, year, acres_already_paid, p.cost_inflation
+        )
+        trial_cost = trial["cash_cost"] + (0.0 if charge_annual else trial_lease)
+        extra = trial_cost - base["cash_cost"]
+        if extra <= reinvest_pool + 1e-6 and trial_cost <= cash_on_hand + 1e-6:
             best = trial_ha
             ha = trial_ha
         else:
@@ -362,23 +393,42 @@ def run_case(p: CaseParams) -> dict:
     prev_ha = 0.0
     ha = p.start_ha
     fmc_paid_cum = 0.0
+    acres_paid = float(LEASE_ACRES_OPENING)
 
     for i, (cid, year, season) in enumerate(zip(CYCLE_IDS, YEARS, SEASONS)):
-        charge_lease = i == 0 or season == "Scarcity"  # annual lease at each scarcity open; C1 already paid at t=0
+        charge_lease = season == "Scarcity"  # annual lease at each scarcity open; C1 already paid at t=0
         if i == 0:
             charge_lease = False  # opening lease already paid
             # rebuild C1 economics from the opening pack, then apply model P&L
             econ = next_cycle_cash_cost(p, ha, 0.0, season, year, charge_annual_lease=False)
             econ["lease"] = OPENING_LEASE  # show the lease in C1 P&L
             econ["capex"] = 0.0  # opening capex is t=0, not a cycle opex
+            acres_paid = float(LEASE_ACRES_OPENING)
             # cash already reduced
         else:
-            # decide area from reinvestment pool
-            ha = choose_next_ha(p, prev_ha, season, year, reinvest_pool, charge_annual_lease=charge_lease)
+            # decide area from reinvestment pool; ordinary cycles may also rise
+            ha = choose_next_ha(
+                p,
+                prev_ha,
+                season,
+                year,
+                reinvest_pool,
+                cash,
+                acres_paid,
+            )
             econ = next_cycle_cash_cost(p, ha, prev_ha, season, year, charge_annual_lease=charge_lease)
+            if season == "Ordinary":
+                extra_lease = incremental_lease_for_cycle(
+                    ha, season, year, acres_paid, p.cost_inflation
+                )
+                econ["lease"] = extra_lease
+                econ["cash_cost"] += extra_lease
+                acres_paid = max(acres_paid, econ["acres_leased"])
+            else:
+                acres_paid = econ["acres_leased"]
             # pay next cycle cash costs from cash on hand
             cash -= econ["cash_cost"]
-            if season == "Scarcity":
+            if ha > prev_ha + 1e-9:
                 base = next_cycle_cash_cost(
                     p, prev_ha, prev_ha, season, year, charge_annual_lease=charge_lease
                 )

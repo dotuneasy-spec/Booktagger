@@ -104,8 +104,8 @@ COVER = """
     <dt>Verdict on the requested 5 ha start</dt><dd>Not possible on ₦20 million. Peak production plus the lease is already ₦22 million.</dd>
     <dt>Planning start</dt><dd>2 hectares, scarcity harvest July–September 2027</dd>
     <dt>Cultivation start</dt><dd>Nursery 1–7 April 2027; transplant 1–7 May 2027</dd>
-    <dt>Path</dt><dd>2 → 2 → 6 → 6 → 20 → 20 → 65 → 65 → 100 ha, reached in Cycle 9</dd>
-    <dt>Planning NPV</dt><dd>₦2.63 billion at 18%, five years, no terminal value</dd>
+    <dt>Path</dt><dd>2 → 6 → 9 → 29 → 40 → 85 → 100 ha, reached in Cycle 7</dd>
+    <dt>Planning NPV</dt><dd>₦3.79 billion at 18%, five years, no terminal value</dd>
   </dl>
   <div class="foot">
     <span>Ogun State → Mile 12, Lagos</span>

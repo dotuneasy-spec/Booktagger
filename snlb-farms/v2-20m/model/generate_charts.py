@@ -95,7 +95,7 @@ def fig_cycle_pnl() -> None:
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=8)
     ax.set_ylabel("₦ million")
-    ax.set_title("Cycle Revenue and Net Profit — Planning Case")
+    ax.set_title("Cycle Revenue and Net Profit — Area Rises Each Cycle")
     ax.legend(frameon=False, fontsize=8)
     save(fig, "fig_cycle_pnl.png")
 
