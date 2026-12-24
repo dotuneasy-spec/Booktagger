@@ -6,11 +6,11 @@
 | --- | --- |
 | [SNLB_Farms_Comprehensive_Feasibility_Study_20m.pdf](./SNLB_Farms_Comprehensive_Feasibility_Study_20m.pdf) | Print-ready study |
 | [SNLB_Farms_Comprehensive_Feasibility_Study_20m.md](./SNLB_Farms_Comprehensive_Feasibility_Study_20m.md) | Source memorandum |
-| [model/financial_model.py](./model/financial_model.py) | 5 ha cash test and ten-cycle path |
+| [model/financial_model.py](./model/financial_model.py) | 2 ha opening pack and ten-cycle path |
 | [model/generate_charts.py](./model/generate_charts.py) | Figures |
 | [model/build_pdf.py](./model/build_pdf.py) | PDF |
 
-**Verdict:** a 5-hectare start is not possible on ₦20 million. Planning start is 2 hectares. Nursery 1–7 April 2027; transplant 1–7 May 2027; scarcity harvest July–September 2027. After Cycle 1, planted area rises every cycle the reinvestment half can fund. Planning path: 2 → 6 → 9 → 29 → 40 → 85 → 100 ha. Section 3.2 of the study lays out where the Cycle 1 ₦20 million goes.
+**Starting point:** 2 hectares. Nursery 1–7 April 2027; transplant 1–7 May 2027; scarcity harvest July–September 2027. After Cycle 1, planted area rises every cycle the reinvestment half can fund. Path: 2 → 6 → 9 → 29 → 40 → 85 → 100 ha. Section 3.2 of the study lays out where the Cycle 1 ₦20 million goes.
 
 The August 2026 study in the parent folder is unchanged.
 

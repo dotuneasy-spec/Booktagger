@@ -5,9 +5,8 @@ SNLB Farms — December 2026 rework.
 Opening capital ₦20,000,000. Of that, ₦3,000,000 leases 100 acres
 at ₦30,000 per acre. Cycle 1 is the 2027 scarcity season.
 
-The requested 5 ha start is tested and rejected on the August 2026
-cost stack. The planning start is the largest whole-hectare scarcity
-cycle that ₦20 million can fund.
+Cycle 1 starts on 2 hectares, the whole-hectare scarcity stand
+that ₦20 million funds on the August 2026 cost stack.
 
 Allocation at every cycle close, after tax:
   15% of NPAT to the farm management company

@@ -61,7 +61,7 @@ def fig_capital_test() -> None:
     for b, v in zip(bars, need):
         ax.text(b.get_x() + b.get_width() / 2, v + 0.6, f"₦{v:.1f}m", ha="center", fontsize=8, color=G0)
     ax.set_ylabel("Cycle 1 scarcity cash need (₦ million)")
-    ax.set_title("Can ₦20 Million Fund a Scarcity Start? Cash Need by Hectare")
+    ax.set_title("Cycle 1 Scarcity Cash Need by Hectare — Start at 2 ha")
     ax.set_ylim(0, max(need) * 1.18)
     ax.legend(frameon=False, fontsize=8)
     save(fig, "fig_capital_test.png")

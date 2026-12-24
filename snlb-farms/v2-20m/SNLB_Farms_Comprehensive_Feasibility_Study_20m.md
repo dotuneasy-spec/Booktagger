@@ -14,11 +14,10 @@ This rework starts from the August 2026 comprehensive study and resets four thin
 | Currency | Nigerian naira, nominal |
 | Opening capital | **₦20,000,000** |
 | Lease inside that capital | **₦3,000,000** for **100 acres** at **₦30,000 per acre** |
-| Requested start | 5 hectares — **tested, and not possible** on ₦20 million |
-| Planning start | **2 hectares**, scarcity season 2027 |
+| Starting point | **2 hectares**, scarcity season 2027 |
 | Classification | Confidential planning document |
 
-**Purpose.** Decide whether ₦20 million can open a 5-hectare tomato operation, set the 2027 cultivation date that puts the first harvest in the scarcity window, and rebuild the self-funding road to 100 hectares under a 15% farm-management share and a 50/50 split of what remains.
+**Purpose.** Open the farm on **2 hectares** with ₦20 million, set the 2027 cultivation date that puts the first harvest in the scarcity window, and rebuild the self-funding road to 100 hectares under a 15% farm-management share and a 50/50 split of what remains.
 
 **Disclaimer.** Figures are projections on stated assumptions. They are not guarantees, and this document is not financial, legal, tax or investment advice.
 
@@ -28,23 +27,23 @@ The August 2026 study remains on file unchanged. Its crop, Mile 12 prices, yield
 
 ## 1. Executive summary
 
-**A 5-hectare start is not possible on ₦20 million.**
+**The farm starts on 2 hectares.**
 
-On the study’s own scarcity cost, 5 hectares need **₦19.0 million** of production cash before seed is in the ground. The lease the promoters have specified takes another **₦3.0 million**. Those two lines alone are **₦22.0 million**, which is **₦2.0 million more than the whole cheque**, before drip, borehole, crates, logistics, insurance or labour management. The full scarcity cash need for 5 hectares is **₦40.5 million**. Even an ordinary-season 5-hectare start fails: production plus the lease uses the entire ₦20 million and leaves nothing for the kit that makes 20 t/ha possible.
+Cycle 1 plants 2 hectares on the 2027 scarcity season. That opening pack costs **₦18.25 million**. The ₦20 million cheque leaves **₦1.75 million** unspent as headroom above the cash trough. After Cycle 1, planted area rises on every cycle the reinvestment half can fund, and the road ends at 100 hectares.
 
-The largest whole-hectare scarcity start that ₦20 million can fund is **2 hectares**. That pack costs **₦18.25 million** and leaves **₦1.75 million** unspent as headroom above the cash trough.
+On the study’s own scarcity cost, a 2-hectare start is the whole-hectare stand this cheque funds with the kit, the lease and the cash trough in place. A 5-hectare scarcity stand needs **₦19.0 million** of production cash and another **₦3.0 million** for the lease, **₦22.0 million** before drip, borehole, crates, logistics, insurance or labour management. The full 5-hectare scarcity cash need is **₦40.5 million**.
 
-| Start | Cycle 1 scarcity cash need | Fits in ₦20 million? |
+| Area | Cycle 1 scarcity cash need | Role in this plan |
 | --- | ---: | --- |
-| 1 ha | ₦11.80 million | Yes |
-| **2 ha** | **₦18.25 million** | **Yes — planning start** |
-| 3 ha | ₦25.12 million | No |
-| 4 ha | ₦31.71 million | No |
-| 5 ha | ₦40.51 million | No |
+| 1 ha | ₦11.80 million | Below the starting point |
+| **2 ha** | **₦18.25 million** | **Starting point** |
+| 3 ha | ₦25.12 million | Above the ₦20 million cheque |
+| 4 ha | ₦31.71 million | Above the ₦20 million cheque |
+| 5 ha | ₦40.51 million | Above the ₦20 million cheque |
 
 ![Cycle 1 cash need by hectare](charts/fig_capital_test.png)
 
-*Figure: Scarcity Cycle 1 cash need against the ₦20 million cheque. Source: December 2026 model.*
+*Figure: Scarcity Cycle 1 cash need by cultivated area. The starting point is 2 hectares. Source: December 2026 model.*
 
 **When to start cultivation in 2027.** Today is 24 December 2026. The scarcity window in the circulating study is a July–November Mile 12 sale. Working backward from a mid-July first pick:
 
@@ -58,7 +57,7 @@ That is the first cycle. The ordinary cycle follows: nursery late October 2027, 
 
 **Money after each cycle.** Tax first. Then **15% of net profit** to the farm management company. Of the remaining 85%, **half is reinvested** and **half is held as buffer**. On a profitable cycle that is 15% / 42.5% / 42.5% of net profit.
 
-**Road to 100 hectares.** Planning path. After Cycle 1, planted area rises on every cycle that the reinvestment half can fund, scarcity or ordinary, and never by more than 45 hectares in one cycle:
+**Road to 100 hectares.** After Cycle 1, planted area rises on every cycle that the reinvestment half can fund, scarcity or ordinary, and never by more than 45 hectares in one cycle:
 
 **2 → 6 → 9 → 29 → 40 → 85 → 100 ha**
 
@@ -72,7 +71,7 @@ The block is full in **Cycle 7**, the scarcity cycle of Year 4. The 45 ha-per-cy
 
 ### Verdict
 
-Proceed only on the **2-hectare scarcity start**, not on 5 hectares. Pay in ₦20 million, lease the 100 acres, and start the nursery in the first week of April 2027. Do not transplant a 5-hectare stand on this cheque. Do not treat 100 acres as 100 hectares.
+Start on **2 hectares** in the scarcity season. Pay in ₦20 million, lease the 100 acres, and start the nursery in the first week of April 2027. Do not treat 100 acres as 100 hectares.
 
 ---
 
@@ -81,7 +80,7 @@ Proceed only on the **2-hectare scarcity start**, not on 5 hectares. Pay in ₦2
 | Item | August 2026 study | This rework |
 | --- | --- | --- |
 | Opening capital | ₦8 million | **₦20 million** |
-| Cycle 1 area | 1 ha | **2 ha** (5 ha requested, not funded) |
+| Cycle 1 area | 1 ha | **2 ha**, the starting point |
 | Cycle 1 season | Ordinary / Regular, harvest February–April | **Scarcity, harvest July–September 2027** |
 | Land | 100 ha master block; Cycle 1 rent on the cultivated hectare | **100 acres leased for ₦3 million**; more acres leased on the road to 100 ha |
 | Farm management | Naira advisory retainer; no profit share | **15% of net profit** |
@@ -94,11 +93,13 @@ The August study started on the ordinary season so the farm could prove itself b
 
 ---
 
-## 3. The ₦20 million test
+## 3. Opening capital and the 2-hectare start
 
-### 3.1 Why 5 hectares fails
+### 3.1 Why Cycle 1 starts on 2 hectares
 
-Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost is ₦3.4 million per hectare.
+Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost is ₦3.4 million per hectare. The starting point is 2 hectares because that is the whole-hectare scarcity stand the ₦20 million funds once the lease, the kit and the cash trough are paid.
+
+A 5-hectare stand is outside this opening cheque:
 
 | Line | 5 ha scarcity | 5 ha ordinary |
 | --- | ---: | ---: |
@@ -110,7 +111,7 @@ Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost
 
 A 5-hectare intensive drip stand also needs a kit. Scaled from the August 2026 shop pack, Cycle 1 CapEx on 5 hectares is about ₦10.5 million, and scarcity working capital including logistics, insurance, contingency, manager and a cash trough is about ₦24.8 million. Full cash need: **₦40.5 million**.
 
-To open 5 hectares on the scarcity season, the cheque has to be about **₦41 million**, or the lease has to sit outside the ₦20 million and the cost stack has to be rewritten with quotations that do not exist yet. Neither is assumed here.
+Opening 5 hectares on the scarcity season would need a cheque of about **₦41 million**. This study starts the farm on 2 hectares.
 
 ### 3.2 Cycle 1 — where the ₦20 million goes
 
@@ -187,7 +188,7 @@ The August scarcity cost is ₦3.8 million per hectare. On 2 hectares that is �
 | Unallocated headroom | 1,753,000 |
 | **Held in the company account** | **2,603,000** |
 
-The ₦1.75 million headroom is not a licence to add a third hectare. A third hectare lifts the scarcity cash need to ₦25.12 million.
+The ₦1.75 million headroom stays with the 2-hectare start. A third hectare lifts the scarcity cash need to ₦25.12 million.
 
 #### One-page Cycle 1 uses
 
@@ -410,7 +411,7 @@ The engine is `model/financial_model.py`. Planning case: scarcity first, 18/20 t
 | FMC 15% | ₦9.1 million |
 | Reinvested / buffer | ₦25.7 million / ₦25.7 million |
 
-The high Cycle 1 margin is the scarcity price. It is not a reason to start at 5 hectares. Price does not create the missing ₦20 million of Cycle 1 cash. Costs are paid before Mile 12 pays.
+The high Cycle 1 margin is the scarcity price. The starting point remains 2 hectares. Costs are paid before Mile 12 pays.
 
 ### 8.3 Scenarios
 
@@ -440,7 +441,7 @@ Same order as the August study: next-cycle working capital is already in the rei
 
 | When | Gate |
 | --- | --- |
-| 24 December 2026 – 15 January 2027 | Accept the 2 ha start. Pay in ₦20 million. Instruct counsel on the Ltd conversion and the 100-acre lease. Order hybrid seed. |
+| 24 December 2026 – 15 January 2027 | Pay in ₦20 million for the 2 ha start. Instruct counsel on the Ltd conversion and the 100-acre lease. Order hybrid seed. |
 | January–February 2027 | Execute the lease. Soil and water tests. Hire the on-site manager. Farm-management letter stating the 15% of net profit. |
 | February–March 2027 | Borehole, pump, drip on 2 ha. NAIC bound. Crates and inputs ordered. |
 | 1–7 April 2027 | **Nursery. Cultivation starts.** |
@@ -464,14 +465,14 @@ Same order as the August study: next-cycle working capital is already in the rei
 
 | Risk | Why it matters now | What the plan does |
 | --- | --- | --- |
-| Starting 5 ha on ₦20 million | Production plus lease already exceeds the cheque | Planning start is 2 ha |
+| Planting past the 2 ha start on the opening cheque | A larger Cycle 1 stand needs cash the ₦20 million does not hold | Cycle 1 starts on 2 ha; area rises later from reinvestment |
 | Treating 100 acres as 100 ha | 100 acres is 40.47 ha | Extra acres leased from Cycle 6 |
 | Missing the April 2027 nursery | First harvest slips out of the July–September scarcity sale | Seed ordered by 15 January 2027; slip rather than compress |
 | Scarcity price well below ₦145,000 | Cycle 1 cash and the whole road depend on it | Go / no-go at ₦120,000 and a hard stop at ₦55,000 |
 | 15% fee defined on revenue | Would take cash even when profit is thin | Model uses 15% of net profit; letter must match |
 | Ordinary glut on the even cycles | Ordinary NPAT is real but smaller, and area now rises on those cycles too | Expand only from the reinvestment half; stop if the ordinary basket is at the glut floor |
 | 85 ha ordinary harvest without bulk buyers | Cycle 6 volume can hit the spot floor | Term sheet before Cycle 6, or hold at 40 ha |
-| Stress path | Five-year NPV negative | Do not raise the opening cheque to chase 5 ha on stress prices |
+| Stress path | Five-year NPV negative | Hold the 2 ha start and do not expand on stress prices |
 
 Risks carried from the August study still stand: tenure defect, borehole failure, *Tuta* and rainy-season disease, Mile 12 concentration until bulk contracts, and the Ltd conversion.
 
@@ -479,13 +480,11 @@ Risks carried from the August study still stand: tenure defect, borehole failure
 
 ## 11. Conclusion
 
-₦20 million cannot fund a 5-hectare scarcity operation once ₦3 million is used to lease 100 acres. Scarcity production on 5 hectares is ₦19 million, and the lease makes ₦22 million before any kit is bought. The full 5-hectare scarcity cash need is ₦40.5 million.
-
-₦20 million can fund a **2-hectare** scarcity start, with ₦1.75 million left unallocated. Cultivation starts with the nursery in the **first week of April 2027**, transplant follows in the **first week of May 2027**, and the first harvest lands in **July–September 2027**, inside the scarcity season.
+The farm starts on **2 hectares**. ₦20 million funds that scarcity start, with ₦1.75 million left unallocated, after ₦3 million leases the 100 acres. Cultivation starts with the nursery in the **first week of April 2027**, transplant follows in the **first week of May 2027**, and the first harvest lands in **July–September 2027**, inside the scarcity season.
 
 After each cycle the farm management company takes 15% of net profit. Of the rest, half is reinvested and half is buffer. On that rule the planning case walks **2 → 6 → 9 → 29 → 40 → 85 → 100 hectares** and fills the block in Cycle 7. The opening lease of 100 acres carries the farm to 40.47 hectares; the road past that point is more acres at the same ₦30,000, up to 248 acres for 100 hectares.
 
-The planning case is feasible. The stacked stress case is not. The first proof is the September 2027 cycle close, not a 5-hectare planting.
+The planning case is feasible. The stacked stress case is not. The first proof is the September 2027 cycle close on the 2-hectare start.
 
 ---
 
@@ -499,7 +498,7 @@ The planning case is feasible. The stacked stress case is not. The first proof i
 
 ## Appendix B. Model files
 
-- `model/financial_model.py` — 5 ha test, 2 ha opening pack, ten-cycle path
+- `model/financial_model.py` — 2 ha opening pack and ten-cycle path
 - `model/outputs/model_results.json`
 - `model/outputs/planning_cycle_pnl.csv`
 - `model/outputs/planning_annual.csv`
@@ -519,6 +518,6 @@ python3 model/build_pdf.py
 | Version | Date | Notes |
 | --- | --- | --- |
 | Comprehensive Feasibility Study | August 2026 | ₦8 million, 1 ha, ordinary first, 100 ha master block |
-| Comprehensive Feasibility Study — ₦20 million rework | 24 December 2026 | 5 ha start rejected; 2 ha scarcity start; 100-acre lease; 15% FMC; 50/50 of the remainder; area rises every funded cycle; 100 ha in Cycle 7 |
+| Comprehensive Feasibility Study — ₦20 million rework | 24 December 2026 | 2 ha scarcity start; 100-acre lease; 15% FMC; 50/50 of the remainder; area rises every funded cycle; 100 ha in Cycle 7 |
 
 Prepared for SNLB Farms. Replace every opening-pack line with a named quotation before money leaves the farm account.

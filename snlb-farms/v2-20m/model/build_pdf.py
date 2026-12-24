@@ -99,10 +99,9 @@ COVER = """
   <p class="eyebrow">Confidential · Promoters and farm-management company</p>
   <h1>SNLB Farms<span>Comprehensive Feasibility Study — December 2026 rework</span></h1>
   <div class="rule"></div>
-  <p class="lede">₦20 million opening capital. Scarcity season as the first cycle in 2027. A 100-acre lease at ₦30,000 per acre. Fifteen percent of net profit to the farm management company, then half of the remainder reinvested and half held as buffer. Road from the feasible start to 100 hectares.</p>
+  <p class="lede">₦20 million opening capital. The farm starts on 2 hectares. Scarcity season as the first cycle in 2027. A 100-acre lease at ₦30,000 per acre. Fifteen percent of net profit to the farm management company, then half of the remainder reinvested and half held as buffer. Road from 2 hectares to 100 hectares.</p>
   <dl>
-    <dt>Verdict on the requested 5 ha start</dt><dd>Not possible on ₦20 million. Peak production plus the lease is already ₦22 million.</dd>
-    <dt>Planning start</dt><dd>2 hectares, scarcity harvest July–September 2027</dd>
+    <dt>Starting point</dt><dd>2 hectares, scarcity harvest July–September 2027</dd>
     <dt>Cultivation start</dt><dd>Nursery 1–7 April 2027; transplant 1–7 May 2027</dd>
     <dt>Path</dt><dd>2 → 6 → 9 → 29 → 40 → 85 → 100 ha, reached in Cycle 7</dd>
     <dt>Planning NPV</dt><dd>₦3.79 billion at 18%, five years, no terminal value</dd>
