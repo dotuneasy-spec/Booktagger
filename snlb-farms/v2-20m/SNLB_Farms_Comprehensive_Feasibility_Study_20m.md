@@ -1,10 +1,10 @@
 # SNLB Farms
 # Comprehensive Feasibility Study
 
-**December 2026 rework — ₦20 million, scarcity first, road to 100 hectares**  
+**December 2026 — ₦20 million, scarcity first, road to 100 hectares**  
 Ogun State, Nigeria — supplying Mile 12 International Market, Lagos
 
-This rework starts from the August 2026 comprehensive study and resets four things the promoters have now fixed: opening capital of **₦20 million**, a first crop that must land in the **scarcity season**, a lease of **100 acres at ₦30,000 per acre**, and a farm-management fee of **15%**. The 50/50 rule is kept. The destination is still **100 hectares**. Two cycles a year remain: one scarcity, one ordinary.
+This is the plan for SNLB Farms. Opening capital is **₦20 million**. The first crop lands in the **scarcity season**. The opening lease is **100 acres at ₦30,000 per acre**. The farm management company takes **15%** of net profit. Of what remains, half is reinvested and half is held as buffer. The farm starts on **2 hectares**. The destination is **100 hectares**. There are two cycles a year: one scarcity, one ordinary.
 
 | Field | Detail |
 | --- | --- |
@@ -17,11 +17,11 @@ This rework starts from the August 2026 comprehensive study and resets four thin
 | Starting point | **2 hectares**, scarcity season 2027 |
 | Classification | Confidential planning document |
 
-**Purpose.** Open the farm on **2 hectares** with ₦20 million, set the 2027 cultivation date that puts the first harvest in the scarcity window, and rebuild the self-funding road to 100 hectares under a 15% farm-management share and a 50/50 split of what remains.
+**Purpose.** Open the farm on **2 hectares** with ₦20 million, set the 2027 cultivation date that puts the first harvest in the scarcity window, and set out the self-funding road to 100 hectares under a 15% farm-management share and a 50/50 split of what remains.
 
 **Disclaimer.** Figures are projections on stated assumptions. They are not guarantees, and this document is not financial, legal, tax or investment advice.
 
-The August 2026 study remains on file unchanged. Its crop, Mile 12 prices, yield floor and cost stack are the baseline used here. What changes is capital, land rent, first-cycle season, farm-management fee, and the expansion path that follows from those changes.
+The crop is hybrid tomato on drip. Planning prices are ₦145,000 a basket in scarcity and ₦33,000 in the ordinary season. Planning yields are 18 t/ha in scarcity and 20 t/ha in the ordinary season. Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost is ₦3.4 million per hectare.
 
 ---
 
@@ -45,7 +45,7 @@ On the study’s own scarcity cost, a 2-hectare start is the whole-hectare stand
 
 *Figure: Scarcity Cycle 1 cash need by cultivated area. The starting point is 2 hectares. Source: December 2026 model.*
 
-**When to start cultivation in 2027.** Today is 24 December 2026. The scarcity window in the circulating study is a July–November Mile 12 sale. Working backward from a mid-July first pick:
+**When to start cultivation in 2027.** Today is 24 December 2026. The scarcity window is a July–November Mile 12 sale. Working backward from a mid-July first pick:
 
 - Order hybrid seed by **15 January 2027** (8–12 week lead).
 - Close the 100-acre lease, soil test and borehole in **January–March 2027**.
@@ -75,21 +75,21 @@ Start on **2 hectares** in the scarcity season. Pay in ₦20 million, lease the 
 
 ---
 
-## 2. What changed from the August 2026 study
+## 2. The plan
 
-| Item | August 2026 study | This rework |
-| --- | --- | --- |
-| Opening capital | ₦8 million | **₦20 million** |
-| Cycle 1 area | 1 ha | **2 ha**, the starting point |
-| Cycle 1 season | Ordinary / Regular, harvest February–April | **Scarcity, harvest July–September 2027** |
-| Land | 100 ha master block; Cycle 1 rent on the cultivated hectare | **100 acres leased for ₦3 million**; more acres leased on the road to 100 ha |
-| Farm management | Naira advisory retainer; no profit share | **15% of net profit** |
-| Profit split | 50% reinvest / 50% buffer of NPAT | 15% FMC, then **50/50 of the remaining 85%** |
-| Path | 1 → 3 → 15 → 27 → 72 → 100 ha in six cycles | **2 → 6 → 9 → 29 → 40 → 85 → 100 ha**, full in Cycle 7 |
-| Prices and yields | ₦33,000 ordinary / ₦145,000 scarcity; 20 / 18 t/ha | Unchanged |
-| Production cost | ₦3.4 million/ha ordinary; ₦3.8 million/ha scarcity | Unchanged, before mechanization discount |
+| Item | Plan |
+| --- | --- |
+| Opening capital | **₦20 million** |
+| Cycle 1 area | **2 ha**, the starting point |
+| Cycle 1 season | **Scarcity, harvest July–September 2027** |
+| Land | **100 acres leased for ₦3 million**; more acres leased on the road to 100 ha |
+| Farm management | **15% of net profit** |
+| Profit split | 15% to the farm management company, then **50/50 of the remaining 85%** |
+| Path | **2 → 6 → 9 → 29 → 40 → 85 → 100 ha**, full in Cycle 7 |
+| Prices and yields | ₦33,000 ordinary / ₦145,000 scarcity; 20 / 18 t/ha |
+| Production cost | ₦3.4 million/ha ordinary; ₦3.8 million/ha scarcity, before mechanization discount |
 
-The August study started on the ordinary season so the farm could prove itself before scarcity. The promoters now want the first cycle to be scarcity. That is agronomically possible in 2027. It also means Cycle 1 carries the higher scarcity cost (₦3.8 million/ha) and the higher scarcity price.
+Cycle 1 is the scarcity season. That is agronomically possible in 2027. Cycle 1 carries the scarcity cost of ₦3.8 million per hectare and the scarcity price of ₦145,000 a basket.
 
 ---
 
@@ -109,7 +109,7 @@ A 5-hectare stand is outside this opening cheque:
 | Opening capital | ₦20,000,000 | ₦20,000,000 |
 | Left for drip, water, crates, haul, insurance, manager | **−₦2,000,000** | **₦0** |
 
-A 5-hectare intensive drip stand also needs a kit. Scaled from the August 2026 shop pack, Cycle 1 CapEx on 5 hectares is about ₦10.5 million, and scarcity working capital including logistics, insurance, contingency, manager and a cash trough is about ₦24.8 million. Full cash need: **₦40.5 million**.
+A 5-hectare intensive drip stand also needs a kit. Cycle 1 CapEx on 5 hectares is about ₦10.5 million, and scarcity working capital including logistics, insurance, contingency, manager and a cash trough is about ₦24.8 million. Full cash need: **₦40.5 million**.
 
 Opening 5 hectares on the scarcity season would need a cheque of about **₦41 million**. This study starts the farm on 2 hectares.
 
@@ -154,7 +154,7 @@ This pays the whole 100-acre block for the year, including the acres Cycle 1 doe
 
 #### Scarcity production — ₦7,600,000
 
-The August scarcity cost is ₦3.8 million per hectare. On 2 hectares that is ₦7.6 million, split on the same shares as the August study.
+Scarcity production cost is ₦3.8 million per hectare. On 2 hectares that is ₦7.6 million.
 
 | Line | Share | ₦ per ha | ₦ for 2 ha |
 | --- | ---: | ---: | ---: |
@@ -234,13 +234,13 @@ The reinvested ₦25.7 million funds the Cycle 2 step from 2 hectares to 6 hecta
 
 ### 3.3 Share capital
 
-Pay **₦20,000,000** into the **SNLB Farms Limited** account as paid-up capital before the lease deposit and before the nursery. The August study’s conversion note still applies: BN 6922259 can sign Cycle 1 papers only with a counsel novation note. The lease of 100 acres should be signed by the limited company.
+Pay **₦20,000,000** into the **SNLB Farms Limited** account as paid-up capital before the lease deposit and before the nursery. BN 6922259 can sign Cycle 1 papers only with a counsel novation note. The lease of 100 acres should be signed by the limited company.
 
 ---
 
 ## 4. 2027 calendar — scarcity as the first cycle
 
-The circulating study defines scarcity as the **July–November** Mile 12 window, and ordinary as **December–June**, with the ordinary harvest planned for February–April so it misses the January crash. Transplant to first pick is **60–90 days**. Nursery is **3–4 weeks**. This rework uses 75 days from transplant to first pick and a five-to-six-week harvest.
+Scarcity is the **July–November** Mile 12 window. Ordinary is **December–June**, with the ordinary harvest planned for February–April so it misses the January crash. Transplant to first pick is **60–90 days**. Nursery is **3–4 weeks**. This plan uses 75 days from transplant to first pick and a five-to-six-week harvest.
 
 **Cultivation starts in April 2027.**
 
@@ -257,12 +257,12 @@ The circulating study defines scarcity as the **July–November** Mile 12 window
 | Harvest and Mile 12 sales | Mid-July to early September 2027 | Whole pick sits inside July–November |
 | Cycle close, 15% FMC, 50/50 | September 2027 | Within 21 days of last sale |
 | Ordinary nursery | Late October 2027 | Second cycle of the year |
-| Ordinary transplant | Late November 2027 | Same rule as the August study |
+| Ordinary transplant | Late November 2027 | Harvest falls in February–April 2028 |
 | Ordinary harvest | February–April 2028 | After the January trough, before the next scarcity |
 
 If the lease, water test or seed is late, **slip the nursery**. Do not compress a May transplant into a June transplant and still call the harvest a scarcity sale. A first pick that starts in October is still inside the window, but it gives up the July–August scarcity prints the ₦145,000 ticket is built on. The planning date is the April nursery.
 
-December 2026 is already inside the ordinary window. Starting now would make Cycle 1 an ordinary harvest in early 2027, which is the opposite of the instruction. The farm waits for the 2027 scarcity cycle.
+December 2026 is already inside the ordinary window. Starting now would make Cycle 1 an ordinary harvest in early 2027. The plan waits for the 2027 scarcity cycle.
 
 ```
 Dec 2026          Apr 2027         May 2027        Jul–Sep 2027       Feb–Apr 2028
@@ -277,22 +277,22 @@ Dec 2026          Apr 2027         May 2027        Jul–Sep 2027       Feb–Ap
 
 ### 5.1 Two cycles a year
 
-| Cycle | Season | Planning yield | Planning price | Role in this rework |
+| Cycle | Season | Planning yield | Planning price | Role in this plan |
 | --- | --- | --- | --- | --- |
 | Odd cycles, starting Cycle 1 | Scarcity, Jul–Nov | 18 t/ha | ₦145,000 / 50 kg basket | First cycle; area may rise |
 | Even cycles | Ordinary, harvest Feb–Apr | 20 t/ha | ₦33,000 / 50 kg basket | Second cycle; area may rise |
 
-One tonne is 20 baskets. Scarcity yield stays 10–12% below ordinary because of rainy-season disease. Drip and fertigation are in from transplant one. Cultivars remain Eva F1 / Platinum F1, with a HortiTom strip from Cycle 2.
+One tonne is 20 baskets. Scarcity yield stays 10–12% below ordinary because of rainy-season disease. Drip and fertigation are in from transplant one. Cultivars are Eva F1 / Platinum F1, with a HortiTom strip from Cycle 2.
 
-### 5.2 Market prices carried forward
+### 5.2 Market prices
 
-The planning tickets are the August study tickets: **₦145,000** scarcity (July 2026 Mile 12 scarcity print) and **₦33,000** ordinary (non-glut, not the January crash). Stress uses **₦55,000** scarcity and **₦15,000** ordinary. Prices are held flat while costs inflate at 12% a year in the planning case and 17% in stress.
+The planning tickets are **₦145,000** scarcity, from the July 2026 Mile 12 scarcity print, and **₦33,000** ordinary, the non-glut price and not the January crash. Stress uses **₦55,000** scarcity and **₦15,000** ordinary. Prices are held flat while costs inflate at 12% a year in the planning case and 17% in stress.
 
-Cycle 1 on 2 hectares is 36 tonnes, **720 baskets**, over five to six weeks — about 20–25 baskets a selling day. Mile 12’s 1,000+ tonnes a day absorbs that. Grade, crate and sell as in the August study: firm hybrid fruit, cash T+0 to T+3, two or three named buyers.
+Cycle 1 on 2 hectares is 36 tonnes, **720 baskets**, over five to six weeks — about 20–25 baskets a selling day. Mile 12’s 1,000+ tonnes a day absorbs that. Grade, crate and sell firm hybrid fruit, cash T+0 to T+3, to two or three named buyers.
 
 ### 5.3 Farm management company — 15%
 
-The August study kept FarmPark, or any successor, on a naira retainer with no profit share. This rework follows the new instruction: **15% of cycle net profit** goes to the farm management company.
+**15% of cycle net profit** goes to the farm management company.
 
 Rules used in the model:
 
@@ -301,9 +301,9 @@ Rules used in the model:
 - The on-site farm manager is still paid inside operating cost. The 15% does not replace that person.
 - The company does not take a second fee out of the 50/50 remainder.
 
-On Cycle 1 planning profit of ₦60.5 million, the farm management company receives **₦9.1 million**. That is a large fee relative to a naira retainer, and it is the instruction. The engagement letter should say whether 15% is of net profit, of revenue, or of cash after harvest. This study uses net profit, because a 15% revenue share on Cycle 1 would be ₦15.7 million and would be charged even in a thin cycle.
+On Cycle 1 planning profit of ₦60.5 million, the farm management company receives **₦9.1 million**. The engagement letter should say whether 15% is of net profit, of revenue, or of cash after harvest. This study uses net profit, because a 15% revenue share on Cycle 1 would be ₦15.7 million and would be charged even in a thin cycle.
 
-FarmPark due-diligence gaps from the August appendix still have to close before anyone is paid: CAC entity, named manager, a farm that can be visited, and a written mandate. The commercial term that changes is the fee.
+Before anyone is paid, the farm management company has to show a CAC entity, a named manager, a farm that can be visited, and a written mandate.
 
 ### 5.4 The 50/50 rule, after the 15%
 
@@ -317,7 +317,7 @@ Planted area rises on the next cycle, scarcity or ordinary, up to the hectares t
 
 ### 5.5 Mechanization
 
-Unchanged thresholds: manual below 5 ha; rented core fleet from 5 ha (about 7% off production cost); bulk inputs and a larger fleet from 25 ha (about 14%); master service from 60 ha (about 20%). Cycle 1 at 2 ha is still manual-plus-hire. The Cycle 2 step to 6 ha is the first mechanized cycle.
+Mechanization thresholds: manual below 5 ha; rented core fleet from 5 ha (about 7% off production cost); bulk inputs and a larger fleet from 25 ha (about 14%); master service from 60 ha (about 20%). Cycle 1 at 2 ha is manual-plus-hire. The Cycle 2 step to 6 ha is the first mechanized cycle.
 
 ---
 
@@ -366,9 +366,9 @@ Expansion is funded only from the reinvestment pool. After Cycle 1, area rises o
 
 *Figure: Planning-case cycle revenue and net profit. Area rises on each cycle until the block is full.*
 
-From Cycle 6, about 70% of volume should already be on bulk terms if the August offtake rule is kept: an 85 ha ordinary harvest should not be dumped on the Mile 12 spot floor. The model applies a 7% blended revenue haircut from 55 ha. Two offtake letters are needed before Cycle 4; a bulk term sheet before Cycle 6 planting. If the term sheet is late, hold at 40 ha rather than planting 85 ha into spot.
+From Cycle 6, about 70% of volume should already be on bulk terms: an 85 ha ordinary harvest should not be dumped on the Mile 12 spot floor. The model applies a 7% blended revenue haircut from 55 ha. Two offtake letters are needed before Cycle 4; a bulk term sheet before Cycle 6 planting. If the term sheet is late, hold at 40 ha rather than planting 85 ha into spot.
 
-Shared works follow the August triggers, funded from reinvestment: second borehole ₦6 million when the farm crosses 15 ha (Cycle 4); packing shed ₦8 million at 27 ha (Cycle 4); packhouse, cold room and third borehole ₦40 million at 72 ha (Cycle 6). Incremental drip on added hectares is ₦1.0 million per hectare after Cycle 1.
+Shared works are funded from reinvestment: second borehole ₦6 million when the farm crosses 15 ha (Cycle 4); packing shed ₦8 million at 27 ha (Cycle 4); packhouse, cold room and third borehole ₦40 million at 72 ha (Cycle 6). Incremental drip on added hectares is ₦1.0 million per hectare after Cycle 1.
 
 ---
 
@@ -427,13 +427,13 @@ The high Cycle 1 margin is the scarcity price. The starting point remains 2 hect
 
 *Figure: Five-year NPV at 18% with no terminal value. Source: December 2026 model.*
 
-The planning NPV is lower than the August study’s ₦5.78 billion because the farm starts later in the calendar, starts on 2 hectares, and pays 15% to the farm management company. Area now rises on every funded cycle, and the block is full in Cycle 7. It is still a large positive NPV on the planning prices.
+The planning NPV is **₦3.79 billion**. The farm starts on 2 hectares, the first harvest is in 2027, and 15% of net profit goes to the farm management company. Area rises on every funded cycle, and the block is full in Cycle 7. The planning prices produce a large positive NPV.
 
 Stress is the decision warning. Ordinary cycles at ₦15,000 lose money. Scarcity at ₦55,000 does not rebuild a 100-hectare road. If Cycle 1 scarcity realises nearer ₦55,000 than ₦145,000, stop at 2 hectares and do not expand the ordinary cycle.
 
 ### 8.4 What the buffer is for
 
-Same order as the August study: next-cycle working capital is already in the reinvestment half; buffer covers a missed scarcity window, a weak ordinary price, a pump failure, and later lease-to-own deposits if the lease allows. It is not processing capital and not a second farm.
+Next-cycle working capital is already in the reinvestment half. Buffer covers a missed scarcity window, a weak ordinary price, a pump failure, and later lease-to-own deposits if the lease allows. It is not processing capital and not a second farm.
 
 ---
 
@@ -461,20 +461,20 @@ Same order as the August study: next-cycle working capital is already in the rei
 
 ---
 
-## 10. Risks that this rework adds
+## 10. Risks
 
-| Risk | Why it matters now | What the plan does |
+| Risk | Why it matters | What the plan does |
 | --- | --- | --- |
 | Planting past the 2 ha start on the opening cheque | A larger Cycle 1 stand needs cash the ₦20 million does not hold | Cycle 1 starts on 2 ha; area rises later from reinvestment |
 | Treating 100 acres as 100 ha | 100 acres is 40.47 ha | Extra acres leased from Cycle 6 |
 | Missing the April 2027 nursery | First harvest slips out of the July–September scarcity sale | Seed ordered by 15 January 2027; slip rather than compress |
 | Scarcity price well below ₦145,000 | Cycle 1 cash and the whole road depend on it | Go / no-go at ₦120,000 and a hard stop at ₦55,000 |
 | 15% fee defined on revenue | Would take cash even when profit is thin | Model uses 15% of net profit; letter must match |
-| Ordinary glut on the even cycles | Ordinary NPAT is real but smaller, and area now rises on those cycles too | Expand only from the reinvestment half; stop if the ordinary basket is at the glut floor |
+| Ordinary glut on the even cycles | Ordinary NPAT is real but smaller, and area rises on those cycles too | Expand only from the reinvestment half; stop if the ordinary basket is at the glut floor |
 | 85 ha ordinary harvest without bulk buyers | Cycle 6 volume can hit the spot floor | Term sheet before Cycle 6, or hold at 40 ha |
 | Stress path | Five-year NPV negative | Hold the 2 ha start and do not expand on stress prices |
 
-Risks carried from the August study still stand: tenure defect, borehole failure, *Tuta* and rainy-season disease, Mile 12 concentration until bulk contracts, and the Ltd conversion.
+Other risks stand with the plan: tenure defect, borehole failure, *Tuta* and rainy-season disease, Mile 12 concentration until bulk contracts, and the Ltd conversion.
 
 ---
 
@@ -517,7 +517,6 @@ python3 model/build_pdf.py
 
 | Version | Date | Notes |
 | --- | --- | --- |
-| Comprehensive Feasibility Study | August 2026 | ₦8 million, 1 ha, ordinary first, 100 ha master block |
-| Comprehensive Feasibility Study — ₦20 million rework | 24 December 2026 | 2 ha scarcity start; 100-acre lease; 15% FMC; 50/50 of the remainder; area rises every funded cycle; 100 ha in Cycle 7 |
+| Comprehensive Feasibility Study | 24 December 2026 | ₦20 million; 2 ha scarcity start; 100-acre lease; 15% FMC; 50/50 of the remainder; area rises every funded cycle; 100 ha in Cycle 7 |
 
 Prepared for SNLB Farms. Replace every opening-pack line with a named quotation before money leaves the farm account.

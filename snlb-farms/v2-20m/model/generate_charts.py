@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Charts for the December 2026 ₦20 million scarcity-first rework."""
+"""Charts for the December 2026 ₦20 million scarcity-first plan."""
 from __future__ import annotations
 
 import json

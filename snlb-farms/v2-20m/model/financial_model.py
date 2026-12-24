@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """
-SNLB Farms — December 2026 rework.
+SNLB Farms — December 2026 plan.
 
 Opening capital ₦20,000,000. Of that, ₦3,000,000 leases 100 acres
 at ₦30,000 per acre. Cycle 1 is the 2027 scarcity season.
 
 Cycle 1 starts on 2 hectares, the whole-hectare scarcity stand
-that ₦20 million funds on the August 2026 cost stack.
+that ₦20 million funds on the planning cost stack.
 
 Allocation at every cycle close, after tax:
   15% of NPAT to the farm management company
@@ -128,7 +128,7 @@ def other_insurance(ha: float, year: int, inflation: float) -> float:
 
 
 def opening_capex(ha: float, season: str) -> dict:
-    """Cycle 1 kit, scaled from the August 2026 1 ha pack."""
+    """Cycle 1 kit for the 2-hectare opening stand."""
     yield_t = 18.0 if season == "Scarcity" else 20.0
     baskets = ha * yield_t / 0.05
     crates_n = max(40, int(round(baskets / 10.0)))

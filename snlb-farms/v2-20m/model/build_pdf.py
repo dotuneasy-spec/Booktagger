@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the December 2026 SNLB Farms rework as a print-ready A4 PDF."""
+"""Build the December 2026 SNLB Farms plan as a print-ready A4 PDF."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -17,7 +17,7 @@ CSS = r"""
   size: A4;
   margin: 16mm 14mm 18mm 14mm;
   @top-left {
-    content: "SNLB Farms  ·  Comprehensive Feasibility Study  ·  December 2026 rework";
+    content: "SNLB Farms  ·  Comprehensive Feasibility Study  ·  December 2026";
     font-family: Inter, "Noto Sans", "DejaVu Sans", sans-serif;
     font-size: 7.5pt;
     color: #5a656c;
@@ -97,7 +97,7 @@ def md_to_body_html(text: str) -> str:
 COVER = """
 <section class="cover">
   <p class="eyebrow">Confidential · Promoters and farm-management company</p>
-  <h1>SNLB Farms<span>Comprehensive Feasibility Study — December 2026 rework</span></h1>
+  <h1>SNLB Farms<span>Comprehensive Feasibility Study — December 2026</span></h1>
   <div class="rule"></div>
   <p class="lede">₦20 million opening capital. The farm starts on 2 hectares. Scarcity season as the first cycle in 2027. A 100-acre lease at ₦30,000 per acre. Fifteen percent of net profit to the farm management company, then half of the remainder reinvested and half held as buffer. Road from 2 hectares to 100 hectares.</p>
   <dl>
@@ -121,7 +121,7 @@ def main() -> None:
 <html lang="en">
 <head>
   <meta charset="utf-8"/>
-  <title>SNLB Farms — Comprehensive Feasibility Study, December 2026 rework</title>
+  <title>SNLB Farms — Comprehensive Feasibility Study, December 2026</title>
   <style>{CSS}</style>
 </head>
 <body>
