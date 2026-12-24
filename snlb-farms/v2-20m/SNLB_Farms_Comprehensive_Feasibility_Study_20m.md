@@ -112,20 +112,64 @@ A 5-hectare intensive drip stand also needs a kit. Scaled from the August 2026 s
 
 To open 5 hectares on the scarcity season, the cheque has to be about **₦41 million**, or the lease has to sit outside the ₦20 million and the cost stack has to be rewritten with quotations that do not exist yet. Neither is assumed here.
 
-### 3.2 What ₦20 million does fund — 2 hectares, scarcity
+### 3.2 Cycle 1 — where the ₦20 million goes
+
+Cycle 1 is the first of the seven cycles that reach 100 hectares. It plants **2 hectares** on the scarcity season. The ₦20 million is paid in before the nursery. The 15% farm-management share is not in this opening cheque; it is paid at the September 2027 cycle close, from profit.
+
+![Cycle 1 uses of ₦20 million](charts/fig_cycle1_uses.png)
+
+*Figure: Cycle 1 uses of the ₦20 million. Source: December 2026 opening pack.*
+
+| Bucket | ₦ | Share of ₦20 million |
+| --- | ---: | ---: |
+| Lease, 100 acres | 3,000,000 | 15.000% |
+| CapEx kit | 4,801,000 | 24.005% |
+| Scarcity production, 2 ha | 7,600,000 | 38.000% |
+| Other working capital | 1,996,000 | 9.980% |
+| Cash trough | 850,000 | 4.250% |
+| Unallocated headroom | 1,753,000 | 8.765% |
+| **Opening capital** | **20,000,000** | **100%** |
+
+#### Lease — ₦3,000,000
 
 | Use | ₦ |
 | --- | ---: |
-| Lease, 100 acres × ₦30,000 | 3,000,000 |
+| 100 acres × ₦30,000 | 3,000,000 |
+
+This pays the whole 100-acre block for the year, including the acres Cycle 1 does not plant. Cycle 1 cultivates 2 hectares, about 4.94 acres. The unused acres are the expansion reserve for later cycles.
+
+#### CapEx kit — ₦4,801,000
+
+| Use | ₦ |
+| --- | ---: |
 | Borehole, pump, tank | 1,430,000 |
 | 2 ha drip and fertigation | 1,900,000 |
 | Genset | 450,000 |
 | Spare pump and drip kit | 75,000 |
-| Crates (72) | 576,000 |
+| Crates, 72 × ₦8,000 | 576,000 |
 | Nursery hardware and tools | 170,000 |
 | Land preparation, 2 ha | 200,000 |
 | **CapEx** | **4,801,000** |
-| Scarcity production, 2 × ₦3.8 million | 7,600,000 |
+
+#### Scarcity production — ₦7,600,000
+
+The August scarcity cost is ₦3.8 million per hectare. On 2 hectares that is ₦7.6 million, split on the same shares as the August study.
+
+| Line | Share | ₦ per ha | ₦ for 2 ha |
+| --- | ---: | ---: | ---: |
+| Hybrid seed and seedlings | 30% | 1,140,000 | 2,280,000 |
+| Fertilizer and fertigation | 20% | 760,000 | 1,520,000 |
+| IPM and crop protection | 12% | 456,000 | 912,000 |
+| Seasonal labour | 18% | 684,000 | 1,368,000 |
+| Irrigation fuel and pump running | 8% | 304,000 | 608,000 |
+| Staking, twine, mulch | 7% | 266,000 | 532,000 |
+| Nursery and miscellaneous | 5% | 190,000 | 380,000 |
+| **Production** | **100%** | **3,800,000** | **7,600,000** |
+
+#### Other working capital — ₦1,996,000
+
+| Use | ₦ |
+| --- | ---: |
 | Mile 12 logistics, 720 baskets × ₦900 | 648,000 |
 | NAIC, 2% of production | 152,000 |
 | Other insurance | 196,000 |
@@ -133,15 +177,59 @@ To open 5 hectares on the scarcity season, the cheque has to be about **₦41 mi
 | Farm manager, ₦70,000 × 6 | 420,000 |
 | Soil and water tests | 80,000 |
 | Counsel, company account, pre-ops | 120,000 |
+| **Other working capital** | **1,996,000** |
+
+#### Cash held back — ₦2,603,000
+
+| Use | ₦ |
+| --- | ---: |
+| Cash trough, held through the last labour and fuel week | 850,000 |
+| Unallocated headroom | 1,753,000 |
+| **Held in the company account** | **2,603,000** |
+
+The ₦1.75 million headroom is not a licence to add a third hectare. A third hectare lifts the scarcity cash need to ₦25.12 million.
+
+#### One-page Cycle 1 uses
+
+| Use | ₦ |
+| --- | ---: |
+| Lease, 100 acres | 3,000,000 |
+| Borehole, pump, tank | 1,430,000 |
+| 2 ha drip and fertigation | 1,900,000 |
+| Genset | 450,000 |
+| Spare pump and drip kit | 75,000 |
+| Crates (72) | 576,000 |
+| Nursery hardware and tools | 170,000 |
+| Land preparation | 200,000 |
+| Hybrid seed and seedlings | 2,280,000 |
+| Fertilizer and fertigation | 1,520,000 |
+| IPM and crop protection | 912,000 |
+| Seasonal labour | 1,368,000 |
+| Irrigation operating | 608,000 |
+| Staking, twine, mulch | 532,000 |
+| Nursery and miscellaneous | 380,000 |
+| Mile 12 logistics | 648,000 |
+| NAIC | 152,000 |
+| Other insurance | 196,000 |
+| Contingency | 380,000 |
+| Farm manager | 420,000 |
+| Soil and water tests | 80,000 |
+| Counsel and pre-ops | 120,000 |
 | Cash trough | 850,000 |
-| **Working capital and trough** | **10,446,000** |
-| **Cash need** | **18,247,000** |
-| **Unallocated headroom** | **1,753,000** |
-| **Opening capital** | **20,000,000** |
+| Unallocated headroom | 1,753,000 |
+| **Total** | **20,000,000** |
 
-The ₦1.75 million headroom stays in the company account. It is not a licence to add a third hectare. A third hectare lifts the scarcity cash need to ₦25.12 million.
+#### What Cycle 1 then returns
 
-Lease cash is the full 100 acres, not the cultivated 2 hectares. The unused acres are the expansion reserve. At ₦30,000 per acre the holding cost is already inside the ₦3 million; there is no separate option fee in this rework.
+| Cycle 1 close | ₦ |
+| --- | ---: |
+| Revenue, 720 baskets × ₦145,000 | 104,400,000 |
+| Net profit after tax | 60,452,170 |
+| Farm management, 15% | 9,067,825 |
+| Reinvested | 25,692,172 |
+| Buffer | 25,692,172 |
+
+The reinvested ₦25.7 million funds the Cycle 2 step from 2 hectares to 6 hectares.
 
 ### 3.3 Share capital
 

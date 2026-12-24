@@ -131,6 +131,27 @@ def fig_buffer() -> None:
     save(fig, "fig_buffer.png")
 
 
+def fig_cycle1_uses() -> None:
+    labels = [
+        "Lease, 100 acres",
+        "CapEx kit",
+        "Scarcity production",
+        "Other working capital",
+        "Cash trough",
+        "Unallocated headroom",
+    ]
+    values = [3.000, 4.801, 7.600, 1.996, 0.850, 1.753]
+    colors = [OR, G0, G1, G2, G3, "#C4A35A"]
+    fig, ax = plt.subplots(figsize=(8.4, 4.0))
+    bars = ax.barh(labels[::-1], values[::-1], color=colors[::-1], height=0.62)
+    for b, v in zip(bars, values[::-1]):
+        ax.text(v + 0.08, b.get_y() + b.get_height() / 2, f"₦{v:.3f}m", va="center", fontsize=8, color=G0)
+    ax.set_xlabel("₦ million")
+    ax.set_title("Where the ₦20 Million Goes in Cycle 1")
+    ax.set_xlim(0, 9.2)
+    save(fig, "fig_cycle1_uses.png")
+
+
 def fig_npv() -> None:
     labels = ["Stress", "Planning", "Upside\n(tax holiday)"]
     npv = [
@@ -151,6 +172,7 @@ def fig_npv() -> None:
 
 def main() -> None:
     fig_capital_test()
+    fig_cycle1_uses()
     fig_land()
     fig_cycle_pnl()
     fig_split()
