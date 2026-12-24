@@ -1,10 +1,15 @@
 # SNLB Farms — Comprehensive Feasibility Study
 
-Commercial tomato production on a leased 100-hectare master block in Ogun State, Nigeria, supplying Mile 12 International Market, Lagos.
+Commercial tomato production on a leased block in Ogun State, Nigeria, supplying Mile 12 International Market, Lagos.
+
+**Current rework (24 December 2026):** [v2-20m/](./v2-20m/) — ₦20 million, scarcity first in 2027, 100-acre lease, 15% farm-management share, road to 100 hectares. A 5-hectare start does not fit the ₦20 million cheque; the planning start is 2 hectares.
+
+The August 2026 study below is unchanged.
 
 | Document | Description |
 | --- | --- |
-| [SNLB_Farms_Comprehensive_Feasibility_Study.pdf](./SNLB_Farms_Comprehensive_Feasibility_Study.pdf) | Print-ready A4 study (charts, three scenarios, DCF) — the document to circulate |
+| [v2-20m/SNLB_Farms_Comprehensive_Feasibility_Study_20m.pdf](./v2-20m/SNLB_Farms_Comprehensive_Feasibility_Study_20m.pdf) | December 2026 rework — the current planning document |
+| [SNLB_Farms_Comprehensive_Feasibility_Study.pdf](./SNLB_Farms_Comprehensive_Feasibility_Study.pdf) | August 2026 print-ready A4 study |
 | [SNLB_Farms_Comprehensive_Feasibility_Study.md](./SNLB_Farms_Comprehensive_Feasibility_Study.md) | Source memorandum |
 | [model/financial_model.py](./model/financial_model.py) | 5-year / 10-cycle model (base, upside, stress; optional ₦80m facility) |
 | [model/generate_charts.py](./model/generate_charts.py) | Rebuild figures |
