@@ -1,28 +1,26 @@
 # SNLB Farms — Comprehensive Feasibility Study
 
-Commercial tomato production on a leased 100-hectare master block in Ogun State, Nigeria, supplying Mile 12 International Market, Lagos.
+Commercial tomato production on a leased block in Ogun State, Nigeria, supplying Mile 12 International Market, Lagos.
+
+**The plan (24 December 2026):** [v2-20m/](./v2-20m/) — ₦20 million, scarcity first in 2027, 100-acre lease, 15% farm-management share, road to 100 hectares. The farm starts on 2 hectares, and planted area then rises every funded cycle.
 
 | Document | Description |
 | --- | --- |
-| [SNLB_Farms_Comprehensive_Feasibility_Study.pdf](./SNLB_Farms_Comprehensive_Feasibility_Study.pdf) | Print-ready A4 study (charts, three scenarios, DCF) — the document to circulate |
-| [SNLB_Farms_Comprehensive_Feasibility_Study.md](./SNLB_Farms_Comprehensive_Feasibility_Study.md) | Source memorandum |
-| [model/financial_model.py](./model/financial_model.py) | 5-year / 10-cycle model (base, upside, stress; optional ₦80m facility) |
-| [model/generate_charts.py](./model/generate_charts.py) | Rebuild figures |
-| [model/build_pdf.py](./model/build_pdf.py) | Rebuild the PDF |
-| [charts/](./charts/) | Figures used in the study |
-| [FarmPark_Partner_File.md](./FarmPark_Partner_File.md) | How FarmPark operates, public track record (Epe, *Sun* interview, no audited accounts), capital-at-work visuals, tomato-farm RACI, remaining DD gaps |
-| [Cycle1_8m_Spend_Rundown.md](./Cycle1_8m_Spend_Rundown.md) | Model 1-ha tomato plan + August 2026 line-item uses for the ₦8 million pack |
+| [v2-20m/SNLB_Farms_Comprehensive_Feasibility_Study_20m.pdf](./v2-20m/SNLB_Farms_Comprehensive_Feasibility_Study_20m.pdf) | December 2026 plan — the planning document |
+| [v2-20m/SNLB_Farms_Comprehensive_Feasibility_Study_20m.md](./v2-20m/SNLB_Farms_Comprehensive_Feasibility_Study_20m.md) | Source study |
+| [v2-20m/model/financial_model.py](./v2-20m/model/financial_model.py) | 2 ha opening pack and ten-cycle path |
+| [v2-20m/model/generate_charts.py](./v2-20m/model/generate_charts.py) | Figures |
+| [v2-20m/model/build_pdf.py](./v2-20m/model/build_pdf.py) | PDF |
 | [legal/SNLB_ENTERPRISE_CAC_BN_6922259.pdf](./legal/SNLB_ENTERPRISE_CAC_BN_6922259.pdf) | CAC business-name certificate (31 March 2023) |
 
-**Prepared:** August 2026  
-**Entity:** SNLB ENTERPRISE (CAC BN 6922259) → proposed **SNLB Farms Limited** (§2.1 of the study)  
-**Opening capital:** ₦8,000,000 (₦3.0m CapEx + ₦5.0m Cycle 1 working capital)  
-**Planning case:** Regular first at non-glut Mile 12 prices — 20/18 t/ha, ₦33,000 / ₦145,000 baskets, full cost stack, NTA 2025 tax
-
-Notion: https://app.notion.com/p/643182fa58b845f88534f33c5d5316f3
+**Prepared:** 24 December 2026  
+**Entity:** SNLB ENTERPRISE (CAC BN 6922259) → proposed **SNLB Farms Limited**  
+**Opening capital:** ₦20,000,000, of which ₦3,000,000 leases 100 acres  
+**Starting point:** 2 hectares, scarcity harvest July–September 2027  
+**Planning case:** 18/20 t/ha, ₦145,000 / ₦33,000 baskets, full cost stack, NTA 2025 tax
 
 ```bash
-python3 model/financial_model.py
-python3 model/generate_charts.py
-python3 model/build_pdf.py
+python3 v2-20m/model/financial_model.py
+python3 v2-20m/model/generate_charts.py
+python3 v2-20m/model/build_pdf.py
 ```
