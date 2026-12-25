@@ -9,7 +9,7 @@ This is the plan for SNLB Farms. Opening capital is **₦20 million**. The first
 | Field | Detail |
 | --- | --- |
 | Entity | **SNLB ENTERPRISE** (CAC BN **6922259**, 31 March 2023) trading as SNLB Farms — convert to **SNLB Farms Limited** before the lease |
-| Prepared | 24 December 2026 |
+| Prepared | 25 December 2026 |
 | Horizon | Five years / ten cycles |
 | Currency | Nigerian naira, nominal |
 | Opening capital | **₦20,000,000** |
@@ -21,7 +21,7 @@ This is the plan for SNLB Farms. Opening capital is **₦20 million**. The first
 
 **Disclaimer.** Figures are projections on stated assumptions. They are not guarantees, and this document is not financial, legal, tax or investment advice.
 
-The crop is hybrid tomato on drip. Planning prices are ₦145,000 a basket in scarcity and ₦33,000 in the ordinary season. Planning yields are 18 t/ha in scarcity and 20 t/ha in the ordinary season. Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost is ₦3.4 million per hectare.
+The crop is hybrid tomato on drip. Planning prices are ₦145,000 a basket in scarcity and ₦33,000 in the ordinary season. Planning yields are 18 t/ha in scarcity and 20 t/ha in the ordinary season. Those planning yields sit at the floor of NIHORT intensive guidance. The NAERLS Agricultural Performance Survey field record for Ogun in 2024 is 7.47 t/ha. Scarcity production cost is ₦3.8 million per hectare. Ordinary production cost is ₦3.4 million per hectare.
 
 ---
 
@@ -31,7 +31,7 @@ The crop is hybrid tomato on drip. Planning prices are ₦145,000 a basket in sc
 
 Cycle 1 plants 2 hectares on the 2027 scarcity season. That opening pack costs **₦18.25 million**. The ₦20 million cheque leaves **₦1.75 million** unspent as headroom above the cash trough. After Cycle 1, planted area rises on every cycle the reinvestment half can fund, and the road ends at 100 hectares.
 
-**When to start cultivation in 2027.** Today is 24 December 2026. The scarcity window is a July–November Mile 12 sale. Working backward from a mid-July first pick:
+**When to start cultivation in 2027.** Today is 25 December 2026. The scarcity window is a July–November Mile 12 sale. Working backward from a mid-July first pick:
 
 - Order hybrid seed by **15 January 2027** (8–12 week lead).
 - Close the 100-acre lease, soil test and borehole in **January–March 2027**.
@@ -50,6 +50,8 @@ That is the first cycle. The ordinary cycle follows: nursery late October 2027, 
 The block is full in **Cycle 7**, the scarcity cycle of Year 4. The 45 ha-per-cycle ceiling binds at Cycle 6 (40 ha to 85 ha). Cycle 1 reinvestment of **₦25.7 million** funds the Cycle 2 step from 2 hectares to 6 hectares.
 
 **Land unit.** 100 acres is **40.47 hectares**, not 100 hectares. The opening ₦3 million lease covers cultivation through Cycle 5, at 40 hectares. Cycle 6 plants 85 hectares and needs **211 acres**. Reaching 100 hectares needs **248 acres** in all, about **₦7.44 million a year** at the same ₦30,000 per acre.
+
+**Productivity.** The plan uses 18 t/ha in scarcity and 20 t/ha in the ordinary season. NIHORT puts intensive tomato yield at 20–40 t/ha. The 2024 APS field yield is 4.54 t/ha for Nigeria and 7.47 t/ha for Ogun. HortiTom 4 and HortiTom 5, both adapted to the rainforest zone, carry potential yields of 27.2 t/ha and 21.7 t/ha. Those variety figures are upside records. They are not the planning yield.
 
 **Planning-case result.** Year 1 net profit **₦95.1 million**. Year 5 net profit **₦3.24 billion** on 100 hectares. Five-year NPV at 18%, no terminal value, **₦3.79 billion**. Cycle 1 scarcity break-even is **₦17,786 per basket** against the ₦145,000 planning price.
 
@@ -72,7 +74,7 @@ Start on **2 hectares** in the scarcity season. Pay in ₦20 million, lease the 
 | Farm management | **15% of net profit** |
 | Profit split | 15% to the farm management company, then **50/50 of the remaining 85%** |
 | Path | **2 → 6 → 9 → 29 → 40 → 85 → 100 ha**, full in Cycle 7 |
-| Prices and yields | ₦33,000 ordinary / ₦145,000 scarcity; 20 / 18 t/ha |
+| Prices and yields | ₦33,000 ordinary / ₦145,000 scarcity; 20 / 18 t/ha, at the NIHORT intensive floor and above the 2024 APS Ogun field yield of 7.47 t/ha |
 | Production cost | ₦3.4 million/ha ordinary; ₦3.8 million/ha scarcity, before mechanization discount |
 
 Cycle 1 is the scarcity season. That is agronomically possible in 2027. Cycle 1 carries the scarcity cost of ₦3.8 million per hectare and the scarcity price of ₦145,000 a basket.
@@ -256,13 +258,76 @@ Dec 2026          Apr 2027         May 2027        Jul–Sep 2027       Feb–Ap
 
 One tonne is 20 baskets. Scarcity yield stays 10–12% below ordinary because of rainy-season disease. Drip and fertigation are in from transplant one. Cultivars are Eva F1 / Platinum F1, with a HortiTom strip from Cycle 2.
 
-### 5.2 Market prices
+### 5.2 Productivity records — NIHORT and APS
+
+Two public records set the productivity range. NIHORT publishes the intensive yield a managed tomato stand can reach. The NAERLS Agricultural Performance Survey, also published as the Agricultural Productivity Survey, records the yield Nigerian farms actually printed.
+
+#### NIHORT records
+
+| Record | Yield | What it is |
+| --- | ---: | --- |
+| NIHORT production guide, intensive cultivation | 20–40 t/ha | Obtainable under intensive cultivation |
+| NIHORT production guide, irrigated dry season | 20–30 t/ha | Irrigation plus good agricultural practice |
+| NIHORT production guide, northern note | Up to 20 t/ha | Yield depends on the agro-ecological zone |
+| HortiTom 5, released 2025 | 21.7 t/ha | Potential yield; rainforest, Guinea and Sudan savanna; bacterial wilt, early blight and leaf curl tolerance |
+| HortiTom 4, released 2025 | 27.2 t/ha | Potential yield; rainforest, derived Guinea and Sudan savanna; bacterial wilt tolerance |
+| HortiTom 2, released 2023 | 49.0 t/ha | Potential yield; rainforest, Guinea and Sudan savanna |
+| HortiTom 3, released 2023 | 63.3 t/ha | Potential yield; rainforest zone |
+
+The HortiTom figures are potential yields on the variety records. They are not the planning yield. HortiTom 4 is on the Nigerian Seed Portal at 27.2 t/ha. HortiTom 2, 3 and 5 are the potential yields stated by the NIHORT Executive Director in December 2026. HortiTom 1, 6 and 7 are released for savanna zones and are not the Ogun record used here.
+
+#### APS records
+
+The latest full APS tomato table is the 2024 wet-season survey. The 2025 APS presentation does not publish a tomato yield table. The 2026 APS forecast, reported on 24 November 2026, says tomato yield stays within 1% of the prior year and does not publish a new tonnes-per-hectare figure.
+
+| APS record | Area | Production | Yield |
+| --- | ---: | ---: | ---: |
+| Nigeria, 2019 | 1,478,420 ha | 3,102,960 t | 2.10 t/ha |
+| Nigeria, 2020 | 1,588,180 ha | 3,294,200 t | 2.07 t/ha |
+| Ogun, 2019 | 58,310 ha | 94,090 t | 1.61 t/ha |
+| Ogun, 2020 | 59,220 ha | 96,270 t | 1.63 t/ha |
+| Nigeria, 2021 | 1,614,740 ha | 3,475,970 t | 2.16 t/ha |
+| Ogun, 2021 | 15,160 ha | 93,870 t | 6.19 t/ha |
+| Nigeria, 2023 | 814,810 ha | 3,679,109 t | 4.52 t/ha |
+| Nigeria, 2024 | 824,035 ha | 3,738,256 t | 4.54 t/ha |
+| Ogun, 2023 | 8,855 ha | 65,477 t | 7.39 t/ha |
+| Ogun, 2024 | 8,997 ha | 67,180 t | 7.47 t/ha |
+| Gombe, 2024, highest state yield | 16,578 ha | 348,695 t | 21.03 t/ha |
+
+The 2021 Ogun area fell from 59,220 ha in 2020 to 15,160 ha, while production stayed near 94,000 t. That is a break in the Ogun series. The 2020 and 2021 Ogun yields are not a smooth trend. The 2024 national area, about 0.82 million ha, is also a different base from the 2020–21 area of about 1.6 million ha. Years are cited separately.
+
+The 2024 APS records heavy tomato pests in Ogun: bacterial wilt, estimated yield loss 80%, and leaf hopper, estimated yield loss 90%, on the affected fields. Those are field-loss records, not the state average. The APS recommendation on the bacterial-wilt row is improved tolerant seed and soil treatment before planting. The 2021 APS recorded moderate bacterial wilt, damping off and blossom-end rot on Ogun tomato, each with an estimated yield loss of 10%.
+
+#### Productivity scenarios
+
+The planning case stays at 18 t/ha scarcity and 20 t/ha ordinary. That is the NIHORT intensive floor, with the scarcity yield held 10% below the ordinary yield. The APS figures are the field baseline. The HortiTom figures are variety-potential scenarios, used only as upside records.
+
+| Scenario | Yield | Cycle 1 on 2 ha | Baskets | Role in this plan |
+| --- | ---: | ---: | ---: | --- |
+| APS national field, 2024 | 4.54 t/ha | 9.08 t | 182 | Field baseline, not the plan |
+| APS Ogun field, 2024 | 7.47 t/ha | 14.94 t | 299 | State field baseline, not the plan |
+| Stress scarcity | 13.5 t/ha | 27.0 t | 540 | Downside already in the financial stress case |
+| **Planning scarcity** | **18 t/ha** | **36.0 t** | **720** | **Cycle 1 plan** |
+| Planning ordinary / NIHORT intensive floor | 20 t/ha | 40.0 t | 800 | Ordinary-cycle plan |
+| HortiTom 5 potential | 21.7 t/ha | 43.4 t | 868 | Variety-potential scenario |
+| HortiTom 4 potential | 27.2 t/ha | 54.4 t | 1,088 | Variety-potential scenario |
+| NIHORT intensive ceiling | 40 t/ha | 80.0 t | 1,600 | Ceiling record, not the plan |
+
+Baskets on the APS rows are rounded to the nearest basket. HortiTom 2 at 49.0 t/ha and HortiTom 3 at 63.3 t/ha stay in the variety table as rainforest potential yields. They are above the NIHORT intensive ceiling and are not planning scenarios.
+
+![Tomato productivity scenarios](charts/fig_yield_scenarios.png)
+
+*Figure: Tomato yield scenarios from the APS field records, the planning case, and the NIHORT intensive range. HortiTom potential yields above 40 t/ha are in the table and are left off this chart. Source: NAERLS APS 2024; NIHORT production guide; NIHORT variety records.*
+
+Cycle 1 is planned at 36 tonnes. At the Ogun APS field yield the same 2 hectares would produce 14.94 tonnes. The gap is the drip, fertigation, staking and IPM stand this plan pays for. Until the Cycle 1 harvest is weighed, 18 t/ha remains a planning yield.
+
+### 5.3 Market prices
 
 The planning tickets are **₦145,000** scarcity, from the July 2026 Mile 12 scarcity print, and **₦33,000** ordinary, the non-glut price and not the January crash. Stress uses **₦55,000** scarcity and **₦15,000** ordinary. Prices are held flat while costs inflate at 12% a year in the planning case and 17% in stress.
 
 Cycle 1 on 2 hectares is 36 tonnes, **720 baskets**, over five to six weeks — about 20–25 baskets a selling day. Mile 12’s 1,000+ tonnes a day absorbs that. Grade, crate and sell firm hybrid fruit, cash T+0 to T+3, to two or three named buyers.
 
-### 5.3 Farm management company — 15%
+### 5.4 Farm management company — 15%
 
 **15% of cycle net profit** goes to the farm management company.
 
@@ -277,7 +342,7 @@ On Cycle 1 planning profit of ₦60.5 million, the farm management company recei
 
 Before anyone is paid, the farm management company has to show a CAC entity, a named manager, a farm that can be visited, and a written mandate.
 
-### 5.4 The 50/50 rule, after the 15%
+### 5.5 The 50/50 rule, after the 15%
 
 At every cycle close, after tax:
 
@@ -287,7 +352,7 @@ At every cycle close, after tax:
 
 Planted area rises on the next cycle, scarcity or ordinary, up to the hectares that reinvestment half can fund. The opening 100 acres are already paid. Extra acres are leased only when the next planting needs more than the acres already paid that year.
 
-### 5.5 Mechanization
+### 5.6 Mechanization
 
 Mechanization thresholds: manual below 5 ha; rented core fleet from 5 ha (about 7% off production cost); bulk inputs and a larger fleet from 25 ha (about 14%); master service from 60 ha (about 20%). Cycle 1 at 2 ha is manual-plus-hire. The Cycle 2 step to 6 ha is the first mechanized cycle.
 
@@ -391,6 +456,7 @@ The high Cycle 1 margin is the scarcity price. The starting point remains 2 hect
 | --- | --- | --- | --- |
 | Scarcity / ordinary price | ₦55,000 / ₦15,000 | ₦145,000 / ₦33,000 | ₦145,000 / ₦33,000 |
 | Yield | 13.5 / 15.0 t/ha | 18 / 20 t/ha | 18 / 20 t/ha |
+| Productivity record beside the case | Below the NIHORT floor; above the 2024 APS Ogun field yield of 7.47 t/ha | NIHORT intensive floor | Same crop yield as planning; tax holiday only |
 | Tax | Full | Full | Holiday |
 | Path | Does not reach 100 ha | Reaches 100 ha in Cycle 7 | Reaches 100 ha in Cycle 6 |
 | 5-year NPV @ 18%, no TV | **−₦19.3 million** | **₦3.79 billion** | **₦7.38 billion** |
@@ -468,7 +534,18 @@ The planning case is feasible. The stacked stress case is not. The first proof i
 - Seed order: 12 weeks before nursery = mid-January 2027.
 - Latest planning transplant that still finishes harvest inside November: about mid-August. That date is a fallback, not the plan.
 
-## Appendix B. Model files
+## Appendix B. Productivity sources
+
+- NIHORT, *Production Guide for Tomatoes*: intensive yield 20–40 t/ha; irrigated dry-season yield 20–30 t/ha. https://nihort.gov.ng/wp-content/uploads/2020/12/PRODUCTION-GUIDE-ON-TOMATO.pdf
+- Nigerian Seed Portal, HortiTom 4 (NGLE-25-23), released 2025, potential yield 27.2 t/ha. https://www.seedportal.org.ng/variety.php?category=&cropid=14&keyword=&task=view&varid=755
+- NIHORT Executive Director, potential yields for HortiTom 2 (49.0 t/ha), HortiTom 3 (63.3 t/ha) and HortiTom 5 (21.7 t/ha), *The Punch*, 16 December 2026.
+- NAERLS / FMAFS, *2024 Wet Season Agricultural Performance in Nigeria*, Table 12.14, tomato. National yield 4.54 t/ha; Ogun yield 7.47 t/ha. The same table is published as the 2024 Agricultural Productivity Survey national report.
+- NAERLS, *2020 Wet Season Agricultural Performance in Nigeria*, Table 10.14: national tomato yield 2.10 t/ha in 2019 and 2.07 t/ha in 2020; Ogun 1.61 t/ha and 1.63 t/ha. https://naerls.gov.ng/wp-content/uploads/2022/11/Agricultural-Performance-Survey-of-2020-Wet-Season-in-Nigeria.pdf
+- NAERLS, *2021 Wet Season Agricultural Performance in Nigeria*: national tomato yield 2.16 t/ha; Ogun 6.19 t/ha. https://naerls.gov.ng/wp-content/uploads/2022/11/Agricultural-Performance-Survey-of-2021-Wet-Season-in-Nigeria.pdf
+- NAERLS 2025 APS presentation to the Minister, 7 October 2025: no tomato yield table.
+- 2026 APS forecast reported by *Tribune*, 24 November 2026: tomato yield change below 1%; no new tonnes-per-hectare figure.
+
+## Appendix C. Model files
 
 - `model/financial_model.py` — 2 ha opening pack and ten-cycle path
 - `model/outputs/model_results.json`
@@ -485,10 +562,11 @@ python3 model/generate_charts.py
 python3 model/build_pdf.py
 ```
 
-## Appendix C. Document control
+## Appendix D. Document control
 
 | Version | Date | Notes |
 | --- | --- | --- |
 | Comprehensive Feasibility Study | 24 December 2026 | ₦20 million; 2 ha scarcity start; 100-acre lease; 15% FMC; 50/50 of the remainder; area rises every funded cycle; 100 ha in Cycle 7 |
+| Comprehensive Feasibility Study | 25 December 2026 | NIHORT and APS productivity records and yield scenarios added. Planning yields stay at 18 / 20 t/ha |
 
 Prepared for SNLB Farms. Replace every opening-pack line with a named quotation before money leaves the farm account.

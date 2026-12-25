@@ -135,6 +135,29 @@ def fig_cycle1_uses() -> None:
     save(fig, "fig_cycle1_uses.png")
 
 
+def fig_yield_scenarios() -> None:
+    labels = [
+        "APS Nigeria 2024",
+        "APS Ogun 2024",
+        "Stress scarcity",
+        "Planning scarcity",
+        "Planning ordinary\nNIHORT floor",
+        "HortiTom 5 potential",
+        "HortiTom 4 potential",
+        "NIHORT intensive ceiling",
+    ]
+    yields = [4.54, 7.47, 13.5, 18.0, 20.0, 21.7, 27.2, 40.0]
+    colors = [G3, G2, RD, G0, G0, G1, G1, OR]
+    fig, ax = plt.subplots(figsize=(8.4, 4.2))
+    bars = ax.barh(labels[::-1], yields[::-1], color=colors[::-1], height=0.62)
+    for b, v in zip(bars, yields[::-1]):
+        ax.text(v + 0.4, b.get_y() + b.get_height() / 2, f"{v:.2f} t/ha" if v < 10 else f"{v:.1f} t/ha", va="center", fontsize=8, color=G0)
+    ax.set_xlabel("Tomato yield (t/ha)")
+    ax.set_title("Productivity Scenarios — APS Field Records and NIHORT Yields")
+    ax.set_xlim(0, 48)
+    save(fig, "fig_yield_scenarios.png")
+
+
 def fig_npv() -> None:
     labels = ["Stress", "Planning", "Upside\n(tax holiday)"]
     npv = [
@@ -155,6 +178,7 @@ def fig_npv() -> None:
 
 def main() -> None:
     fig_cycle1_uses()
+    fig_yield_scenarios()
     fig_land()
     fig_cycle_pnl()
     fig_split()
