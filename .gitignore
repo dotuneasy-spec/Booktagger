@@ -3,4 +3,5 @@ __pycache__/
 .DS_Store
 snlb-farms/build/
 snlb-farms/v2-20m/build/
+snlb-farms/v3-1ha/build/
 snlb-farms/charts/orig_*
