@@ -1,6 +1,6 @@
 # SNLB Farms — December 2026 plan, 1-hectare start
 
-₦8 million opening capital. The farm starts on 1 hectare. Scarcity season is the first cycle in 2027. Cycle 1 leases 3 acres at ₦30,000 per acre. An optional ₦80 million injection can be taken after Cycle 1. Prices, yields, the 15% farm-management share, the 50/50 remainder and the expansion rule are the same formula used for the 2-hectare start.
+₦8 million opening capital. The farm starts on 1 hectare. Scarcity season is the first cycle in 2027. Cycle 1 leases 3 acres at ₦30,000 per acre. An optional ₦80 million injection can be taken after Cycle 1. Prices, yields, the 15% farm-management share, the 50/50 remainder and the expansion rule are the planning formula for this start.
 
 | Document | Description |
 | --- | --- |
