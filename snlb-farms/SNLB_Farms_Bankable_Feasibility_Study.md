@@ -192,7 +192,7 @@ Until incorporation, the venture is not a bankable borrower. Cycle 1 can legally
 
 ### 4.2 Suggested share capital and reserved matters
 
-- Authorised share capital: at least ₦20 million (headroom for the recommended ₦12 million paid-in plus later lease-to-own or equipment).
+- Authorised share capital: enough headroom for the recommended ₦12 million paid-in plus later lease-to-own or equipment.
 - Board: promoter + one independent with agribusiness or audit experience from Cycle 3 (15 ha).
 - Reserved matters (MEMART / shareholders’ agreement): new debt above ₦10 million; related-party leases; change of 50/50 allocation policy; sale of the master-lease interest; any offtake > 40% of a cycle with a single counterparty without board note.
 - External accountant from Cycle 1; **audited financial statements from Year 1** (statement of affairs is acceptable only for a BOA file in the first months).

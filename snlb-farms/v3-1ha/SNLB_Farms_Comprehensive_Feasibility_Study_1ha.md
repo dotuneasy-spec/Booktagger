@@ -6,7 +6,7 @@ Ogun State, Nigeria — supplying Mile 12 International Market, Lagos
 
 This is the plan for SNLB Farms. Opening capital is **₦8 million**. The first crop lands in the **scarcity season**. Cycle 1 leases **3 acres at ₦30,000 per acre**. The unused block stays on option until expansion pays for more acres. The farm management company takes **15%** of net profit. Of what remains, half is reinvested and half is held as buffer. The farm starts on **1 hectare**. The destination is **100 hectares**. An optional **₦80 million** injection can be taken after the Cycle 1 close. There are two cycles a year: one scarcity, one ordinary.
 
-This study keeps the same formula as the 2-hectare plan: the same prices, yields, 15% share, 50/50 remainder, and expansion rule. Opening capital is ₦8 million, and Cycle 1 starts on 1 hectare.
+This study uses the planning prices, yields, 15% share, 50/50 remainder, and expansion rule. Opening capital is ₦8 million, and Cycle 1 starts on 1 hectare.
 
 | Field | Detail |
 | --- | --- |
@@ -576,9 +576,6 @@ python3 model/build_pdf.py
 
 | Version | Date | Notes |
 | --- | --- | --- |
-| Comprehensive Feasibility Study | 24 December 2026 | ₦20 million; 2 ha scarcity start; 100-acre lease; 15% FMC; 50/50 of the remainder; area rises every funded cycle; 100 ha in Cycle 7 |
-| Comprehensive Feasibility Study | 25 December 2026 | NIHORT and APS productivity records and yield scenarios added. Planning yields stay at 18 / 20 t/ha |
-| Comprehensive Feasibility Study | 30 December 2026 | Same formula as the 2 ha plan, with Cycle 1 started on 1 hectare. Path 1 → 3 → 4 → 14 → 18 → 58 → 74 → 100 ha. 100 ha in Cycle 8 |
-| Comprehensive Feasibility Study | 30 December 2026 | Opening capital cut to ₦8 million. Cycle 1 leases 3 acres. Optional ₦80 million injection after Cycle 1. |
+| Comprehensive Feasibility Study | 30 December 2026 | ₦8 million opening capital. Cycle 1 on 1 hectare. Cycle 1 leases 3 acres. Optional ₦80 million injection after Cycle 1. Path 1 → 3 → 4 → 14 → 18 → 58 → 74 → 100 ha. 100 ha in Cycle 8. |
 
 Prepared for SNLB Farms. Replace every opening-pack line with a named quotation before money leaves the farm account.

@@ -7,8 +7,8 @@ at ₦30,000 per acre. The unused block sits on option until expansion
 pays for more acres. Cycle 1 is the 2027 scarcity season.
 
 Cycle 1 starts on 1 hectare. Prices, yields, the 15% farm-management
-share, the 50/50 remainder and the expansion rule are the same formula
-used for the 2-hectare start. An optional ₦80 million injection can be
+share, the 50/50 remainder and the expansion rule are the planning
+formula for this start. An optional ₦80 million injection can be
 taken after the Cycle 1 close.
 
 Allocation at every cycle close, after tax:
@@ -604,7 +604,7 @@ def run_case(p: CaseParams, inject_after_c1: bool = False) -> dict:
         last = [c for c in cycles if c["year"] == yrow["year"]][-1]
         yrow["closing_cash"] = last.get("cash_after_split", last.get("cash_after_harvest"))
 
-    # DCF: t=0 -20m; annual FCF = EBIT*(1-t) + DA - capex - FMC
+    # DCF: t=0 -opening capital; annual FCF = EBIT*(1-t) + DA - capex - FMC
     tax_rate = 0.0 if p.tax_mode == "holiday" else 0.34
     fcf = []
     for yrow in years_out:
@@ -622,8 +622,8 @@ def run_case(p: CaseParams, inject_after_c1: bool = False) -> dict:
     dcf_cfs = [-OPENING_CAPITAL] + fcf
     # Remove double count: year 1 EBIT already deducted lease and cash opex.
     # Capex is not in EBIT. Good.
-    # But t=0 -20m and year 1 FCF uses after-tax EBIT which includes spending
-    # the 20m. That double-counts the investment. Standard project CF:
+    # But t=0 -opening capital and year 1 FCF uses after-tax EBIT which includes spending
+    # that capital. That double-counts the investment. Standard project CF:
     # t=0 = -opening capital; year FCF = NOPAT + DA - capex, and NOPAT is
     # computed from EBIT that deducted operating costs paid from that capital.
     # The cash that funded those costs came from the opening capital, so
@@ -751,7 +751,7 @@ def main() -> None:
         "scarcity_trials": max_feasible_start("Scarcity"),
         "ordinary_trials": max_feasible_start("Ordinary"),
     }
-    # Same formula as the 2-hectare plan. The opening stand is fixed at 1 ha.
+    # The opening stand is fixed at 1 ha.
     start_ha = 1.0
 
     results = {
