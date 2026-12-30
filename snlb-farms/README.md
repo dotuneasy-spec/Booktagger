@@ -2,7 +2,7 @@
 
 Commercial tomato production on a leased block in Ogun State, Nigeria, supplying Mile 12 International Market, Lagos.
 
-**The 1-hectare start (30 December 2026):** [v3-1ha/](./v3-1ha/) — the same ₦20 million formula as the 2-hectare plan, with Cycle 1 started on 1 hectare. Scarcity first in 2027, 100-acre lease, 15% farm-management share, road to 100 hectares.
+**The 1-hectare start (30 December 2026):** [v3-1ha/](./v3-1ha/) — ₦8 million opening capital, Cycle 1 on 1 hectare, optional ₦80 million after Cycle 1. Same prices, yields, 15% farm-management share and 50/50 rule as the earlier plans.
 
 **The 2-hectare start (24 December 2026):** [v2-20m/](./v2-20m/) — ₦20 million, scarcity first in 2027, 100-acre lease, 15% farm-management share, road to 100 hectares. The farm starts on 2 hectares, and planted area then rises every funded cycle.
 
@@ -18,7 +18,8 @@ Commercial tomato production on a leased block in Ogun State, Nigeria, supplying
 
 **Prepared:** 30 December 2026  
 **Entity:** SNLB ENTERPRISE (CAC BN 6922259) → proposed **SNLB Farms Limited**  
-**Opening capital:** ₦20,000,000, of which ₦3,000,000 leases 100 acres  
+**Opening capital:** ₦8,000,000, of which ₦90,000 leases 3 acres  
+**Optional later injection:** ₦80,000,000 after Cycle 1, if Cycle 1 printed  
 **Starting point:** 1 hectare, scarcity harvest July–September 2027  
 **Planning case:** 18/20 t/ha, ₦145,000 / ₦33,000 baskets, full cost stack, NTA 2025 tax
 

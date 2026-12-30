@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """
-SNLB Farms — December 2026 plan, 1-hectare start.
+SNLB Farms — December 2026 plan, 1-hectare start, ₦8 million opening capital.
 
-Opening capital ₦20,000,000. Of that, ₦3,000,000 leases 100 acres
-at ₦30,000 per acre. Cycle 1 is the 2027 scarcity season.
+Opening capital ₦8,000,000. Cycle 1 leases only the acres it plants,
+at ₦30,000 per acre. The unused block sits on option until expansion
+pays for more acres. Cycle 1 is the 2027 scarcity season.
 
-Cycle 1 starts on 1 hectare. The cost stack, prices, yields, 15%
-farm-management share, 50/50 remainder and expansion rule are the
-same formula used for the 2-hectare start.
+Cycle 1 starts on 1 hectare. Prices, yields, the 15% farm-management
+share, the 50/50 remainder and the expansion rule are the same formula
+used for the 2-hectare start. An optional ₦80 million injection can be
+taken after the Cycle 1 close.
 
 Allocation at every cycle close, after tax:
   15% of NPAT to the farm management company
@@ -30,10 +32,16 @@ OUT = Path(__file__).resolve().parent / "outputs"
 OUT.mkdir(parents=True, exist_ok=True)
 
 ACRE_HA = 0.40468564224
-LEASE_ACRES_OPENING = 100
+LEASE_ACRES_OPENING = 3  # 1 ha needs 2.47 acres; lease 3 acres at Cycle 1
 LEASE_PER_ACRE = 30_000
-OPENING_LEASE = LEASE_ACRES_OPENING * LEASE_PER_ACRE  # 3,000,000
-OPENING_CAPITAL = 20_000_000
+OPENING_LEASE = LEASE_ACRES_OPENING * LEASE_PER_ACRE  # 90,000
+OPENING_CAPITAL = 8_000_000
+OPTIONAL_INJECTION = 80_000_000
+# Tight Cycle 1 lines so the scarcity hectare fits inside ₦8 million.
+OPENING_OTHER_INSURANCE = 104_000
+OPENING_CONTINGENCY = 106_000
+OPENING_COUNSEL = 0
+OPENING_TROUGH = 0
 MASTER_HA = 100.0
 HA_CAP_ADD = 45.0
 FMC_RATE = 0.15
@@ -93,7 +101,7 @@ def acres_for_ha(ha: float) -> float:
 
 
 def lease_acres_needed(cultivated_ha: float) -> float:
-    """Hold the opening 100 acres until cultivation needs more land."""
+    """Lease the acres cultivation needs. Cycle 1 opens on 3 acres."""
     need = acres_for_ha(cultivated_ha)
     return max(LEASE_ACRES_OPENING, math.ceil(need - 1e-9))
 
@@ -164,12 +172,12 @@ def opening_working_capital(ha: float, season: str, prod_peak: float, prod_reg: 
         "production": prod,
         "logistics": baskets * LOGISTICS,
         "naic": NAIC_RATE * prod,
-        "other_insurance": 180_000 + 8_000 * ha,
-        "contingency": CONTINGENCY * prod,
+        "other_insurance": OPENING_OTHER_INSURANCE if ha <= 1 else 180_000 + 8_000 * ha,
+        "contingency": OPENING_CONTINGENCY if ha <= 1 else CONTINGENCY * prod,
         "farm_manager": management_payroll(ha, 1, 0.0),
         "soil_water_tests": 80_000,
-        "preops_counsel_ltd": 120_000,
-        "cash_trough": round(600_000 * math.sqrt(ha) / 10_000) * 10_000,
+        "preops_counsel_ltd": OPENING_COUNSEL,
+        "cash_trough": OPENING_TROUGH if ha <= 1 else round(600_000 * math.sqrt(ha) / 10_000) * 10_000,
     }
     items["baskets"] = baskets
     items["total"] = sum(v for k, v in items.items() if k != "baskets")
@@ -193,7 +201,7 @@ def cycle1_cash_need(ha: float, season: str = "Scarcity") -> dict:
 
 
 def five_ha_impossibility() -> dict:
-    """Production plus the stated lease already exceeds ₦20 million."""
+    """Production plus a 100-acre lease already exceeds ₦8 million."""
     peak_prod = 5 * 3_800_000
     ordinary_prod = 5 * 3_400_000
     return {
@@ -373,7 +381,7 @@ def choose_next_ha(
     return best
 
 
-def run_case(p: CaseParams) -> dict:
+def run_case(p: CaseParams, inject_after_c1: bool = False) -> dict:
     start = cycle1_cash_need(p.start_ha, "Scarcity")
     if not start["fits"] and p.start_ha > 0:
         # still run, but mark infeasible opening
@@ -402,6 +410,8 @@ def run_case(p: CaseParams) -> dict:
             # rebuild C1 economics from the opening pack, then apply model P&L
             econ = next_cycle_cash_cost(p, ha, 0.0, season, year, charge_annual_lease=False)
             econ["lease"] = OPENING_LEASE  # show the lease in C1 P&L
+            econ["insurance"] = start["wc"]["naic"] + CARGO_RATE * start["wc"]["logistics"] + start["wc"]["other_insurance"]
+            econ["contingency"] = start["wc"]["contingency"]
             econ["capex"] = 0.0  # opening capex is t=0, not a cycle opex
             acres_paid = float(LEASE_ACRES_OPENING)
             # cash already reduced
@@ -514,6 +524,14 @@ def run_case(p: CaseParams) -> dict:
         cycles[-1]["buffer_cum"] = buffer
         cycles[-1]["reinvest_pool"] = reinvest_pool
         cycles[-1]["cash_covers_buffer"] = cash + 1e-6 >= buffer
+        cycles[-1]["injection"] = 0.0
+
+        if inject_after_c1 and i == 0:
+            cash += OPTIONAL_INJECTION
+            reinvest_pool += OPTIONAL_INJECTION
+            cycles[-1]["injection"] = OPTIONAL_INJECTION
+            cycles[-1]["cash_after_split"] = cash
+            cycles[-1]["reinvest_pool"] = reinvest_pool
 
         if season == "Ordinary":
             year_cycles = [c for c in cycles if c["year"] == year]
@@ -599,6 +617,8 @@ def run_case(p: CaseParams) -> dict:
     # Opening lease and WC are operating, recovered in year 1 revenue/costs
     # already inside EBIT. So year 1 FCF should NOT deduct opening lease/WC
     # again. Current fcf deducts capex including opening kit — correct.
+    if inject_after_c1:
+        fcf[0] -= OPTIONAL_INJECTION
     dcf_cfs = [-OPENING_CAPITAL] + fcf
     # Remove double count: year 1 EBIT already deducted lease and cash opex.
     # Capex is not in EBIT. Good.
@@ -628,6 +648,8 @@ def run_case(p: CaseParams) -> dict:
 
     return {
         "params": asdict(p),
+        "inject_after_c1": inject_after_c1,
+        "injection": OPTIONAL_INJECTION if inject_after_c1 else 0.0,
         "opening": start,
         "cycles": cycles,
         "years": years_out,
@@ -750,7 +772,8 @@ def main() -> None:
         },
     }
     for key, params in build_cases(start_ha).items():
-        results[key] = run_case(params)
+        results[key] = run_case(params, inject_after_c1=False)
+        results[f"{key}_inject"] = run_case(params, inject_after_c1=True)
 
     (OUT / "model_results.json").write_text(json.dumps(clean(results), indent=2), encoding="utf-8")
 
@@ -799,7 +822,7 @@ def main() -> None:
     )
 
     print("=" * 78)
-    print("SNLB FARMS — ₦20m SCARCITY-FIRST, 1 HA START")
+    print("SNLB FARMS — ₦8m SCARCITY-FIRST, 1 HA START")
     print("=" * 78)
     imp = feasibility["five_ha"]
     print("\n5 ha test")
@@ -811,10 +834,13 @@ def main() -> None:
     print("\nScarcity start trials")
     for t in feasibility["scarcity_trials"]["trials"]:
         print(f"  {t['ha']:.0f} ha  need {fmt(t['need'])}  gap {fmt(t['gap'])}  fits={t['fits']}")
-    print(f"\nPlanning start: {start_ha:.0f} ha (fixed; 2 ha remains the earlier plan)")
-    print(f"100 acres = {LEASE_ACRES_OPENING * ACRE_HA:.2f} ha; 100 ha = {acres_for_ha(100):.1f} acres")
+    opening = cycle1_cash_need(start_ha, "Scarcity")
+    print(f"\nPlanning start: {start_ha:.0f} ha")
+    print(f"  Opening need {fmt(opening['need'])}  gap {fmt(opening['gap'])}  fits={opening['fits']}")
+    print(f"  Opening lease {LEASE_ACRES_OPENING:.0f} acres = {fmt(OPENING_LEASE)}")
+    print(f"100 ha = {acres_for_ha(100):.1f} acres")
 
-    for key in ("planning", "upside", "stress"):
+    for key in ("planning", "upside", "stress", "planning_inject", "upside_inject", "stress_inject"):
         r = results[key]
         d = r["dcf"]
         print(f"\n### {r['params']['name']}")

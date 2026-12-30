@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Charts for the December 2026 ₦20 million scarcity-first plan, 1-hectare start."""
+"""Charts for the December 2026 ₦8 million scarcity-first plan, 1-hectare start."""
 from __future__ import annotations
 
 import json
@@ -15,6 +15,7 @@ RESULTS = json.loads((ROOT / "model" / "outputs" / "model_results.json").read_te
 PLAN = RESULTS["planning"]
 UP = RESULTS["upside"]
 ST = RESULTS["stress"]
+PINJ = RESULTS["planning_inject"]
 
 G0 = "#1B4D3E"
 G1 = "#2F6F5B"
@@ -55,11 +56,12 @@ def fig_land() -> None:
     labels = [c["id"] for c in cs]
     ha = [c["ha"] for c in cs]
     fig, ax = plt.subplots(figsize=(8.4, 3.8))
-    ax.bar(labels, ha, color=G0, width=0.62)
-    ax.axhline(40.47, color=OR, ls="--", lw=1.3, label="Opening lease: 100 acres = 40.47 ha")
+    ax.bar(labels, ha, color=G0, width=0.62, label="₦8m only")
+    inj = [c["ha"] for c in PINJ["cycles"]]
+    ax.plot(labels, inj, color=OR, marker="o", lw=1.8, label="With optional ₦80m after Cycle 1")
     ax.axhline(100, color=G1, ls=":", lw=1.2, label="100 ha destination")
     ax.set_ylabel("Cultivated area (ha)")
-    ax.set_title("Road to 100 Hectares — Planning Case, 1 ha Start")
+    ax.set_title("Road to 100 Hectares — Planning Case, ₦8m and 1 ha Start")
     ax.set_ylim(0, 118)
     ax.legend(frameon=False, fontsize=8)
     save(fig, "fig_land_expansion.png")
@@ -121,24 +123,24 @@ def fig_cycle1_uses() -> None:
     trough = opening["wc"]["cash_trough"] / 1_000_000
     other = (opening["wc"]["total"] - opening["wc"]["production"] - opening["wc"]["cash_trough"]) / 1_000_000
     headroom = opening["gap"] / 1_000_000
+    lease = opening["lease"] / 1_000_000
     labels = [
-        "Lease, 100 acres",
+        "Lease, 3 acres",
         "CapEx kit",
         "Scarcity production",
         "Other working capital",
-        "Cash trough",
-        "Unallocated headroom",
     ]
-    values = [3.000, capex, prod, other, trough, headroom]
-    colors = [OR, G0, G1, G2, G3, "#C4A35A"]
-    fig, ax = plt.subplots(figsize=(8.4, 4.0))
+    values = [lease, capex, prod, other]
+    colors = [OR, G0, G1, G2]
+    fig, ax = plt.subplots(figsize=(8.4, 3.6))
     bars = ax.barh(labels[::-1], values[::-1], color=colors[::-1], height=0.62)
     for b, v in zip(bars, values[::-1]):
-        ax.text(v + 0.08, b.get_y() + b.get_height() / 2, f"₦{v:.3f}m", va="center", fontsize=8, color=G0)
+        ax.text(v + 0.06, b.get_y() + b.get_height() / 2, f"₦{v:.3f}m", va="center", fontsize=8, color=G0)
     ax.set_xlabel("₦ million")
-    ax.set_title("Where the ₦20 Million Goes in Cycle 1 — 1 ha Start")
-    ax.set_xlim(0, 10.0)
+    ax.set_title("Where the ₦8 Million Goes in Cycle 1 — 1 ha Start")
+    ax.set_xlim(0, 5.0)
     save(fig, "fig_cycle1_uses.png")
+    _ = trough, headroom
 
 
 def fig_yield_scenarios() -> None:
@@ -165,18 +167,19 @@ def fig_yield_scenarios() -> None:
 
 
 def fig_npv() -> None:
-    labels = ["Stress", "Planning", "Upside\n(tax holiday)"]
+    labels = ["Stress", "Planning", "Planning\n+ ₦80m", "Upside\n(tax holiday)"]
     npv = [
         ST["dcf"]["npv_18_no_tv"] / 1e9,
         PLAN["dcf"]["npv_18_no_tv"] / 1e9,
+        PINJ["dcf"]["npv_18_no_tv"] / 1e9,
         UP["dcf"]["npv_18_no_tv"] / 1e9,
     ]
-    colors = [RD, G0, G2]
+    colors = [RD, G0, OR, G2]
     fig, ax = plt.subplots(figsize=(7.4, 3.7))
     bars = ax.bar(labels, npv, color=colors, width=0.55)
     ax.axhline(0, color=G0, lw=1)
     ax.set_ylabel("5-year NPV @ 18% (₦ billion, no terminal value)")
-    ax.set_title("Scenario NPV at 18% — Scarcity-First ₦20 Million, 1 ha Start")
+    ax.set_title("Scenario NPV at 18% — Scarcity-First ₦8 Million, 1 ha Start")
     for b, v in zip(bars, npv):
         label = f"₦{v:.2f}bn" if abs(v) >= 0.1 else f"₦{v * 1000:.0f}m"
         ax.text(b.get_x() + b.get_width() / 2, v + (0.12 if v >= 0 else -0.28), label, ha="center", fontsize=9, color=G0)

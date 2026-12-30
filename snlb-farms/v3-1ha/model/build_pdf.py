@@ -31,7 +31,7 @@ CSS = r"""
     letter-spacing: 0.08em;
   }
   @bottom-left {
-    content: "December 2026  ·  ₦20 million  ·  1 ha start  ·  Ogun → Mile 12";
+    content: "December 2026  ·  ₦8 million  ·  1 ha start  ·  Ogun → Mile 12";
     font-family: Inter, "Noto Sans", "DejaVu Sans", sans-serif;
     font-size: 7.5pt;
     color: #5a656c;
@@ -99,12 +99,12 @@ COVER = """
   <p class="eyebrow">Confidential · Promoters and farm-management company</p>
   <h1>SNLB Farms<span>Comprehensive Feasibility Study — December 2026</span></h1>
   <div class="rule"></div>
-  <p class="lede">₦20 million opening capital. The farm starts on 1 hectare. Scarcity season as the first cycle in 2027. A 100-acre lease at ₦30,000 per acre. Fifteen percent of net profit to the farm management company, then half of the remainder reinvested and half held as buffer. Road from 1 hectare to 100 hectares. Same formula as the 2-hectare plan.</p>
+  <p class="lede">₦8 million opening capital. The farm starts on 1 hectare. Scarcity season as the first cycle in 2027. Cycle 1 leases 3 acres at ₦30,000 per acre. Fifteen percent of net profit to the farm management company, then half of the remainder reinvested and half held as buffer. An optional ₦80 million injection after Cycle 1 can accelerate the road to 100 hectares.</p>
   <dl>
     <dt>Starting point</dt><dd>1 hectare, scarcity harvest July–September 2027</dd>
     <dt>Cultivation start</dt><dd>Nursery 1–7 April 2027; transplant 1–7 May 2027</dd>
-    <dt>Path</dt><dd>1 → 3 → 4 → 14 → 18 → 58 → 74 → 100 ha, reached in Cycle 8</dd>
-    <dt>Planning NPV</dt><dd>₦2.84 billion at 18%, five years, no terminal value</dd>
+    <dt>Path</dt><dd>1 → 3 → 4 → 14 → 18 → 58 → 74 → 100 ha, reached in Cycle 8; Cycle 5 if the ₦80 million is injected</dd>
+    <dt>Planning NPV</dt><dd>₦2.86 billion at 18%, five years, no terminal value; ₦5.12 billion with the optional injection</dd>
   </dl>
   <div class="foot">
     <span>Ogun State → Mile 12, Lagos</span>
